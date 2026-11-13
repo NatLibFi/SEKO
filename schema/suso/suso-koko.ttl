@@ -1,5 +1,8 @@
-@prefix yso-meta: <http://www.yso.fi/onto/yso-meta/> .
 @prefix koko: <http://www.yso.fi/onto/koko-meta/> .
+@prefix mao: <http://www.yso.fi/onto/mao/> .
+@prefix mao: <http://www.yso.fi/onto/tao/> .
+@prefix yso: <http://www.yso.fi/onto/yso/> .
+@prefix lcsh: <http://id.loc.gov/authorities/subjects/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -7,7 +10,35 @@
 @prefix mao-meta: <http://www.yso.fi/onto/mao-meta/> .
 @prefix tao-meta: <http://www.yso.fi/onto/tao-meta/> .
 @prefix tsr-meta: <http://www.yso.fi/onto/tsr-meta/> .
-@prefix  suso: <http://www.yso.fi/onto/suso/> .
+@prefix yso-meta: <http://www.yso.fi/onto/yso-meta/> .
+#
+@prefix  suso: <https://github.com/NatLibFi/SEKO/blob/main/schema/suso/> .
+#
+
+## Version 1 - all narrower conepts of "musical instruments" from the KOKO-ontology.
+## suso: identifier "numbers" are set equal to the matching koko-concept numbers.
+suso:  a owl:Ontology , skos:ConceptScheme ;   
+    dc:creator <http://www.wikidata.org/entity/Q95592946> ;       # Jarmo Saarikko
+    dct:contributor  <http://www.wikidata.org/entity/Q95592946>,  # Jarmo Saarikko
+    dc:created "2026-11-10"^^xsd:date ;
+    dc:title "Suomalainen soitinontologia"@fi ,
+             "Finländsk ontologi för musikinstrument"@sv ,
+             "Finnish Musical Instrument Ontology (SUSO)"@en ;
+    dct:language <http://lexvo.org/id/iso639-3/fin>, <http://lexvo.org/id/iso639-3/swe>, <http://lexvo.org/id/iso639-3/eng> ;
+    dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+    foaf:homepage <https://github.com/NatLibFi/SEKO/> .
+    dc:source "SUSO is based on the Finnish YSO, MAO/TAO and KOKO-ontologies."@en ;
+    dc:identifier <https://natlibfi.github.io/SEKO/schema/suso/> ;
+  dct:language <http://id.loc.gov/vocabulary/iso639-1/fi>,
+             <http://id.loc.gov/vocabulary/iso639-1/sv>,
+             <http://id.loc.gov/vocabulary/iso639-1/en> ;
+  dct:subject   <http://www.yso.fi/onto/yso/p1808> ;  # musiikki
+  foaf:homepage <https://github.com/NatLibFi/SEKO/> ;
+  skos:hasTopConcept fmpo:MediumOfPerformance ;
+  dct:relation  koko:, yso: , mao: , lcsh: ;  
+  owl:versionInfo "0.01" ;
+  dct:comment "v0.01 - Start with KOKO musical instrument as top concept, no relationships" ;
+
 
  suso:s887 rdf:type skos:Concept ,  yso-meta:Concept ;
     skos:exactMatch <http://www.yso.fi/onto/koko/p887> ;
@@ -58,6 +89,7 @@
     skos:prefLabel "harpinstrument"@sv .
 
  suso:s4466 rdf:type skos:Concept ,  oma-meta:Concept ,  yso-meta:Concept ;
+    skos:topConceptOf suso: ;
     skos:exactMatch <http://www.yso.fi/onto/koko/p4466> ;
     skos:prefLabel "electronic musical instruments"@en ;
     skos:prefLabel "sähkösoittimet"@fi ;
