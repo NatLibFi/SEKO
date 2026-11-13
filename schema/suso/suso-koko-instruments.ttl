@@ -39,19 +39,18 @@ suso:s32104
      skos:Concept,
      <http://www.yso.fi/onto/yso-meta/Concept> ;
   skos:inScheme suso: ;
-  skos:topConceptOf suso: :
-  skos:broader <http://www.yso.fi/onto/koko/p31786> ;
+  skos:topConceptOf suso: ; 
+  skos:broadMatch <http://www.yso.fi/onto/koko/p31786> ;
   skos:closeMatch 
-      <http://www.wikidata.org/entity/Q34379> ,
-      <http://id.loc.gov/authorities/subjects/sh85088961> ;
+      <http://www.wikidata.org/entity/Q34379> ;
   skos:exactMatch 
-       koko:p32104 yso:p7110, mao:p274 ;
+       koko:p32104 yso:p7110, mao:p274 , <http://id.loc.gov/authorities/subjects/sh85088961> ;
   skos:narrower 
        suso:s6220, suso:s48881, suso:s4466, suso:s48869, suso:s8722, suso:s8846, suso:s1190, suso:s35576, suso:s8347, suso:s13512, suso:s78417 ;
-       "musiikki-instrumentti"@fi ;
   skos:prefLabel 
       "musical instruments"@en,
       "soittimet"@fi,
+      "musiikki-instrumentti"@fi ,
       "musikinstrument"@sv,
       "čuojanasat"@se ;
   skos:altLabel 
