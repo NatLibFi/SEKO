@@ -21,7 +21,8 @@ Specific emphasis will be made to include traditional Finnish musical instrument
 [New and deprecated concepts in Masterdata](doc/README.md)   
 [Instrument classification](classification/README.md)  
 [Project Wiki](https://github.com/NatLibFi/SEKO/wiki/) (guidelines, plans, etc)  
-  
+Prefixes point to [fmpo:](./schema/fmpo/README.md)  and [suso:](./schema/suso/README.md)
+
 [Sources for music instruments and their labels](https://github.com/NatLibFi/SEKO/wiki/0.02-Sources-for-music-instruments-and-their-labels)  
 [Soitinnimien ohjeluettelo (2017)](https://github.com/NatLibFi/SEKO/wiki/9-Aidatrumpetista-zimbalomiin) (copy of archived version of the pevious vocabulary before Seko)  
 [Music museums and instrument collections and music archives](doc/collections.md)  
