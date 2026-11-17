@@ -37,6 +37,9 @@ Read this documentation as web pages at [https://natlibfi.github.io/SEKO/](https
 **Week 45**
 - Setting up the concept schema for suso: based on YSO and MAO data models. Registerin the domain.
 - Reading literature. Browsing for the traditional instruments.
+**Week 45**
+- [SWIB26](https://forum.swib.org/about) - Semantic Web In Libraries conference (online) 16-18. Nov. 2026
+- Testing [SkosPlay](https://skos-play.sparna.fr/play/home) for visualization of the ontology hierarchy (while editing as turtle-files)
 
 ## Background
 
