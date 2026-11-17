@@ -35,8 +35,10 @@ Read this documentation as web pages at [https://natlibfi.github.io/SEKO/](https
 
 ### <a id="202611">2026-11</a> NOVEMBER
 **Week 45**
-- Setting up the concept schema for suso: based on YSO and MAO data models. Registerin the domain.
-- Reading literature. Browsing for the traditional instruments.
+- Setting up the concept schema for suso: based on YSO and MAO data models. Starting the registration of the prefix a w3id.org.
+
+**Week 46**
+- Reading literature. Browsing for the traditional instruments and ontology editors.
 
 **Week 47**
 - [SWIB26](https://forum.swib.org/about) - Semantic Web In Libraries conference (online) 16-18. Nov. 2026
