@@ -44,6 +44,9 @@ Read this documentation as web pages at [https://natlibfi.github.io/SEKO/](https
 - [SWIB26](https://forum.swib.org/about) - Semantic Web In Libraries conference (online) 16-18. Nov. 2026
 - Testing [SkosPlay!](https://skos-play.sparna.fr/play/home) for visualization of the ontology hierarchy (and conversion of table to turtle format)
 
+**Week 48**
+- Created a preliminary suso: concept schema in turtle format with the 143 musical instruments of the KOKO ontology (concepts from YSO, MAOTAO, OMA) -- [schema/suso](./schema/suso/).
+
 ## Background
 
 The project process is done in accordance with the Finnish expert group on music metadata (MUUSA) which maintains the Seko vocabulary.
