@@ -56,7 +56,11 @@ Read this documentation as web pages at [https://natlibfi.github.io/SEKO/](https
 
 **Week 48**
 
-- Created a preliminary suso: concept schema in turtle format with the 143 musical instruments of the KOKO ontology (concepts from YSO, MAOTAO, OMA) -- [schema/suso](./schema/suso/).
+- Created a preliminary suso: concept schema in turtle format with the 143 musical instruments of the KOKO ontology (concepts from YSO, MAOTAO, OMA) -- [schema/suso](./schema/suso/). Started entering suso: information to the Masterdata-table and restructuring it. Started planning the process to produce both ontologies from the same table sharing some of the properties.
+
+**Week 49**
+
+- Continued updating the Masterdata table from the preliminary suso: ontology data.
 
 ## Background
 
