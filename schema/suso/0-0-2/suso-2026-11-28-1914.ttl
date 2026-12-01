@@ -22,10 +22,16 @@
 @prefix yso-meta: <http://www.yso.fi/onto/yso-meta/> .
 @prefix suso: <https://github.com/NatLibFi/SEKO/blob/main/schema/suso/> .
 @prefix suso-meta: <https://github.com/NatLibFi/SEKO/blob/main/schema/suso/> .
+@prefix fmpo: <https://w3id.org/fmpo/> .
+@prefix fmpo-meta: <https://w3id.org/fmpo/> .
 
 #
 # Concept scheme
 #
+yso-meta:Concept a skos:Concept ;
+    skos:prefLabel "YSO-käsite"@fi, "YSO concept"@en ;
+.
+# 
 suso:
     a owl:Ontology ,
         skos:ConceptScheme ;
@@ -48,8 +54,8 @@ suso:
     dc:type <http://purl.org/dc/dcmitype/Dataset> ;
     skos:hasTopConcept suso:s32104 ;
     dct:created "2026-11-01"^^xsd:date ;
-    dct:modified "2026-11-23"^^xsd:date ;
-    owl:versionInfo "0.02"^^xsd:text .
+    dct:modified "2026-11-24"^^xsd:date ;
+    owl:versionInfo "0.03"^^xsd:text .
 #
 # CONCEPTS
 # 
@@ -154,7 +160,7 @@ suso:s1670
         <http://www.wikidata.org/entity/Q51290> ;
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m4138> ; # "huuliharpunsoittaja", "munspelare"
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-11-09"^^xsd:date .
+    dct:modified "2023-11-19"^^xsd:date .
 
 suso:s2779
     a skos:Concept ,
@@ -175,8 +181,7 @@ suso:s2779
         <http://www.wikidata.org/entity/Q8343> ;
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m3080> ; # "klarinetisti"
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-06-23"^^xsd:date ;
-    dct:modified "2026-01-22"^^xsd:date .
+    dct:modified "2026-11-22"^^xsd:date .
 
 suso:s4114
     a skos:Concept ,
@@ -195,7 +200,7 @@ suso:s4114
         <http://www.wikidata.org/entity/Q1327327> ;
     skos:related suso:s32538 ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date .
+    dct:modified "2026-11-22"^^xsd:date .
 
 suso:s4389
     a skos:Concept ,
@@ -214,7 +219,8 @@ suso:s4389
         "Knäppinstrument med vertikala strängar. (ALLFO)"@sv ;
     skos:exactMatch koko:p4389 ,
         yso:p16639 ;
-    skos:closeMatch lcsh:sh85058984 .
+    skos:closeMatch lcsh:sh85058984 ;
+    dct:modified "2026-11-25"^^xsd:date .
 
 suso:s4466
     a skos:Concept ,
@@ -249,13 +255,14 @@ suso:s4466
     skos:scopeNote "Yleisnimitys tähän soitinryhmään kuuluvista soittimista. Termiä on suositeltavaa käyttää aina, kun soitinta ei voi tarkemmin määritellä tai jos soittimia on niin monia, ettei niiden erittely ole tarkoituksenmukaista. (Seko)"@fi ;
     skos:exactMatch koko:p4466 ,
         <http://www.yso.fi/onto/oma/p542> ,
-        yso:p618 ;
+        yso:p618 ,
+        fmpo:01021;
     skos:closeMatch lcsh:sh85089002 ,
         <http://urn.fi/urn:nbn:fi:au:seko:01021> ,
         <http://www.mimo-db.eu/InstrumentsKeywords/2209> ,
         <http://www.wikidata.org/entity/Q1327500> ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2026-11-19"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s4475
     a skos:Concept ,
@@ -271,10 +278,13 @@ suso:s4475
     skos:exactMatch koko:p4475 ,
         yso:p3696 ;
     skos:closeMatch lcsh:sh85011545 ,
-        <http://www.wikidata.org/entity/Q258896> ;
+        <https://id.loc.gov/authorities/performanceMediums/mp2013015053>,
+        <http://www.wikidata.org/entity/Q258896> ,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3226> ,
+        <https://dbpedia.org/page/Banjo> ;
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m4140> ; #  "banjonsoittaja"
     dct:created "1989-01-01"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s5362
     a skos:Concept ,
@@ -291,12 +301,14 @@ suso:s5362
     skos:definition "Jo 1000-luvulta lähtien tunnettu vaskipuhallin, joka koostuu suukappaleesta, luistista ja kello-osasta. Tästä vetopasuunasta kehitettiin 1820-luvulla venttiileillä varustettu malli, venttiilipasuuna. (YSO)"@fi ,
         "Bleckblåsinstrument känt redan sedan 1000-talet, med munstycke, cylindriskt tonrör och dragbygel. Utifrån dragbasunen utvecklades på 1820-talet en modell försedd med ventil, som kallas ventilbasun. (ALLFO)"@sv ;
     skos:exactMatch koko:p5362 ,
-        yso:p15375 ;
+        yso:p15375 ,
+        fmpo:00752 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00752> ;
     skos:closeMatch lcsh:sh85137992 ,
         <http://www.wikidata.org/entity/Q8350> ;
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m4137> ; # "pasunisti", "basunist"
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-11-09"^^xsd:date .
+    dct:modified "2023-11-26"^^xsd:date .
 
 suso:s5557
     a skos:Concept ,
@@ -318,7 +330,7 @@ suso:s5557
     skos:relatedMatch <http://www.yso.fi/onto/koko/p89475> ; # "sellomusiikki"
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m2766> ; # "sellisti", "cellist"
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-11-09"^^xsd:date .
+    dct:modified "2023-11-26"^^xsd:date .
 
 suso:s5837
     a skos:Concept ,
@@ -332,13 +344,14 @@ suso:s5837
     skos:definition "Vastakkain värisevällä lehdykkäparilla varustettu puupuhallin. (YSO)"@fi ,
         "Träblåsinstrument med rörbladspar som vibrerar mot varandra. (ALLFO)"@sv ;
     skos:exactMatch koko:p5837 ,
-        yso:p981 ;
+        yso:p981 ,
+        <http://www.mimo-db.eu/InstrumentsKeywords/4232> ;
     skos:closeMatch lcsh:sh85093674 ,
         <http://www.wikidata.org/entity/Q8377> ;
     skos:related suso:s13366 ;
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m4145> ; # "oboisti", "oboist"
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-06-23"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s6059
     a skos:Concept ,
@@ -363,12 +376,14 @@ suso:s6059
     skos:definition "Pienikokoinen vapaalehdykkäsoitin, jonka ilmansyöttö tapahtuu käsipalkein ja joka on varustettu soittimen kummassakin päässä olevalla koskettimistolla tai näppäimistöllä. (YSO)"@fi ,
         "Litet fritungeinstrument, vars lufttillförsel sker med handbälgar och som är försett med tangenter i bägge ändarna av instrumentet. (ALLFO)"@sv ;
     skos:exactMatch koko:p6059 ,
-        yso:p11333 ;
+        yso:p11333 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00395>;
     skos:closeMatch lcsh:sh85000385 ,
-        <http://www.wikidata.org/entity/Q79838> ;
+        <http://www.wikidata.org/entity/Q79838> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015001> ;
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m2912> ; #  "harmonikansoittaja"
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-11-09"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s6098
     a skos:Concept ,
@@ -380,12 +395,15 @@ suso:s6098
         "lyre"@en ,
         "lyra"@se ;
     skos:exactMatch koko:p6098 ,
-        yso:p13910 ;
+        yso:p13910 ,
+        fmpo:00625 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00625> ;
     skos:closeMatch lcsh:sh85079175 ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015437> ,
         <http://www.wikidata.org/entity/Q201129> ;
+    skos:definition "Antiikin aikainen kielisoitin. Nimitystä on käytetty myös rebecin tyyppisistä varhaisista jousisoittimista sekä lyyran muotoisesta kellopelistä."@fi ;
     dct:created "1997-12-04"^^xsd:date ;
-    dct:modified "2023-04-04"^^xsd:date ;
-    dct:modified "2026-11-18"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s6220
     a skos:Concept ,
@@ -400,8 +418,7 @@ suso:s6220
         suso:s41205 ,
         suso:s49099 ,
         suso:s49109 ,
-        suso:s49122 ,
-        suso:s92673 ;
+        suso:s49122 ; 
     skos:prefLabel "puhallinsoittimet"@fi ,
         "blåsinstrument"@sv ,
         "wind instruments"@en ,
@@ -424,7 +441,7 @@ suso:s6220
     skos:related <http://www.yso.fi/onto/koko/p86829> ; # "puhallinmusiikki"
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m4148> ; # "puhallinsoittaja", "blåsinstrumentalist"
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-11-09"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s6437
     a skos:Concept ,
@@ -443,9 +460,10 @@ suso:s6437
     skos:exactMatch koko:p6437 ,
         yso:p9332 ;
     skos:closeMatch lcsh:sh85149919 ,
+        <https://id.loc.gov/authorities/performanceMediums/mp2013015824> ,
         <http://www.wikidata.org/entity/Q76239> ;
     dct:created "1997-12-04"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s7129
     a skos:Concept ,
@@ -464,7 +482,7 @@ suso:s7129
     skos:closeMatch lcsh:sh85035141 ,
         <http://www.wikidata.org/entity/Q190172> ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-11-09"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s7844
     a skos:Concept ,
@@ -478,12 +496,14 @@ suso:s7844
     skos:definition "Pienikokoinen luuttusoitin, jossa on yleensä neljä kieliparia. (YSO)"@fi ,
         "Litet lutinstrument med vanligen fyra strängpar. (ALLFO)"@sv ;
     skos:exactMatch koko:p7844 ,
-        yso:p16915 ;
+        yso:p16915 ,
+        fmpo:00637,
+        <http://urn.fi/urn:nbn:fi:au:seko:00637>;
     skos:closeMatch lcsh:sh85080452 ,
         <http://www.wikidata.org/entity/Q302497> ;
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m4136> ; # "mandoliininsoittaja", "mandolinspelare"
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-07-05"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s8006
     a skos:Concept ,
@@ -503,11 +523,13 @@ suso:s8006
     skos:definition "Metallirunkoinen lyömäsoitin, jonka viritystasoa voidaan muuttaa jopa soittamisen aikana. Sinfoniaorkesterissa on normaalisti useampia patarumpuja. (YSO)"@fi ,
         "Slaginstrument med stomme i metall, vars stämning kan ändras t.o.m. under spelandets gång. (ALLFO)"@sv ;
     skos:exactMatch koko:p8006 ,
-        yso:p19572 ;
+        yso:p19572 ,
+        fmpo:00753 , 
+        <http://urn.fi/urn:nbn:fi:au:seko:00753> ;
     skos:closeMatch lcsh:sh85135469 ,
         <http://www.wikidata.org/entity/Q189737> ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2024-05-14"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s8214
     a skos:Concept ,
@@ -521,11 +543,15 @@ suso:s8214
     skos:altLabel "vasaraklaveeri"@fi ,
         "hammarklaver"@sv ;
     skos:definition "Nykyaikaisen pianon puurakenteinen varhaismuoto. (YSO)"@fi ,
-        "Tidig form av det nutida pianot. (ALLFO)"@sv ;
+        "Tidig form av det nutida pianot. (ALLFO)"@sv ,
+        "Early version of the piano created in Italy in the 18th century. (Wikipedia)"@en ;
     skos:exactMatch koko:p8214 ,
-        yso:p12748 ;
+        yso:p12748 ,
+        fmpo:00344 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00344> ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1521313> ;
     dct:created "1996-02-20"^^xsd:date ;
-    dct:modified "2022-12-01"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s8347
     a skos:Concept ,
@@ -542,7 +568,8 @@ suso:s8347
         "skrapidiofon"@sv ,
         "scraping instrument"@en ;
     skos:exactMatch koko:p8347 ,
-        yso:p19020 ;
+        yso:p19020 ,
+        fmpo:x507 ; # temp id
     skos:closeMatch <http://www.wikidata.org/entity/Q1644824> ;
     dct:created "1987-01-01"^^xsd:date ;
     dct:modified "2023-03-04"^^xsd:date .
@@ -562,9 +589,11 @@ suso:s8722
         "gammalt instrument"@sv ,
         "period instrument"@en ;
     skos:definition "Jonakin historiallisena aikakautena käytetyistä soittimista tehtyjä rekonstruktioita. Periodisoittimia käytetään historiallisesti mahdollisimman autenttisen esityksen aikaansaamiseksi. (YSO)"@fi ,
-        "Rekonstruktioner av instrument som använts under någon historisk tidsperiod. Periodinstrument används för att åstadkomma så historiskt autentiska föreställningar som möjligt. (ALLFO)"@sv ;
+        "Rekonstruktioner av instrument som använts under någon historisk tidsperiod. Periodinstrument används för att åstadkomma så historiskt autentiska föreställningar som möjligt. (ALLFO)"@sv ,
+        "Musical instruments which have been made in the same way they were made hundreds of years ago. This is done so that earlier music will sound like it did when it was first composed. (Wikipedia)";
     skos:exactMatch koko:p8722 ,
         yso:p18395 ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q75044936> ;
     dct:created "2001-11-06"^^xsd:date ;
     dct:modified "2020-10-09"^^xsd:date .
 
@@ -587,17 +616,19 @@ suso:s8846
     skos:altLabel "klaviaturinstrument"@sv ;
     skos:hiddenLabel "kosketinsoitin"@fi ,
         "keyboard instrument"@en ;
-    skos:definition "Soitin, jota soitetaan sormilla koskettimiston yksittäisiä säveliä vastaavia koskettimia painamalla. (YSO)"@fi ,
-        "Instrument som spelas genom att trycka med fingrarna på tangenter som motsvarar enskilda toner. (ALLFO)"@sv ;
     skos:exactMatch koko:p8846 ,
         <http://www.yso.fi/onto/oma/p51> ,
-        yso:p7982 ;
+        yso:p7982 ,
+        fmpo:00543 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00543>;
     skos:closeMatch lcsh:sh85072117 ,
         <http://www.wikidata.org/entity/Q52954> ;
     skos:relatedMatch <http://www.yso.fi/onto/koko/p93524> ; # "kosketinsoitinmusiikki"@fi
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m4056> ; # "kosketinsoittaja"@fi, "keyboardist"@sv
+    skos:definition "Soitin, jota soitetaan sormilla koskettimiston yksittäisiä säveliä vastaavia koskettimia painamalla. (YSO)"@fi ,
+        "Instrument som spelas genom att trycka med fingrarna på tangenter som motsvarar enskilda toner. (ALLFO)"@sv ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2024-01-04"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s9208
     a skos:Concept ,
@@ -613,12 +644,14 @@ suso:s9208
     skos:altLabel "cittror"@sv ;
     skos:hiddenLabel "sitrasoitin"@fi ,
         "zither instrument"@en ;
-    skos:definition "Kielisoitin, jossa on kielet, kielirunko ja irrotettava kaikukoppa. Sitrasoittimet jaotellaan eri muotoisten kielirunkojen mukaan. (YSO)"@fi ,
-        "Knäppinstrument med strängar spända över en flatbottnad resonanslåda utan hals. (ALLFO)"@sv ;
     skos:exactMatch koko:p9208 ,
         yso:p5856 ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/3610> ;
+    skos:definition "Kielisoitin, jossa on kielet, kielirunko ja irrotettava kaikukoppa. Sitrasoittimet jaotellaan eri muotoisten kielirunkojen mukaan. (YSO)"@fi ,
+        "Knäppinstrument med strängar spända över en flatbottnad resonanslåda utan hals. (ALLFO)"@sv ;
+    skos:scopeNote "Myös yleisnimitys kaikille kaulattomille kielisoittimille, joissa kielet on pingotettu kaikupohjan yli. (WIkipedia)"@fi ;
     dct:created "1997-12-04"^^xsd:date ;
-    dct:modified "2020-10-09"^^xsd:date .
+    dct:modified "2026-11-27"^^xsd:date .
 
 suso:s9235
     a skos:Concept ,
@@ -634,20 +667,23 @@ suso:s9235
     skos:hiddenLabel "puupuhallin"@fi ,
         "woodwind instrument"@en ,
         "muorraboson"@se ;
-    skos:definition "Puhallinsoitin, jonka ääni syntyy ilmavirran osuessa joko reunaan tai tulppakanavaan (huilusoittimet) tai ruokolehdykän värähtelystä (lehdykkäsoittimet). Puupuhaltimia valmistetaan puun lisäksi usein myös metallista. (YSO)"@fi ,
-        "Blåsinstrument vars ljud uppkommer då en luftström träffar antingen en kant eller kanal (flöjtinstrument), eller av vibration i rörblad (rörbladsinstrument). Träblåsinstrument tillverkas ofta förutom av trä också av metall. (ALLFO)"@sv ;
-    skos:exactMatch koko:p9235 ,
-        yso:p982 ;
+        skos:exactMatch koko:p9235 ,
+        yso:p982 ,
+        fmpo:00817 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00817> ;
     skos:closeMatch lcsh:sh85147966 ,
         <http://www.wikidata.org/entity/Q181247> ;
+    skos:definition "Puhallinsoitin, jonka ääni syntyy ilmavirran osuessa joko reunaan tai tulppakanavaan (huilusoittimet) tai ruokolehdykän värähtelystä (lehdykkäsoittimet). Puupuhaltimia valmistetaan puun lisäksi usein myös metallista. (YSO)"@fi ,
+        "Blåsinstrument vars ljud uppkommer då en luftström träffar antingen en kant eller kanal (flöjtinstrument), eller av vibration i rörblad (rörbladsinstrument). Träblåsinstrument tillverkas ofta förutom av trä också av metall. (ALLFO)"@sv ;
+    suso-meta:user <http://www.wikidata.org/entity/Q25616474> ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2024-04-19"^^xsd:date .
+    dct:modified "2026-11-27"^^xsd:date .
 
 suso:s9575
     a skos:Concept ,
         yso-meta:Concept ;
     skos:inScheme suso: ;
-    skos:broader suso:s16043 ;
+    skos:broader suso:s16043 ; 
     skos:prefLabel "alttoviulu"@fi ,
         "viola"@sv ,
         "viola"@en ,
@@ -656,16 +692,16 @@ suso:s9575
         "altfiol"@sv ,
         "altviolin"@sv ,
         "viola"@se ;
-    skos:definition "Viuluperheen alttoääninen viulu.  (YSO)"@fi ,
-        "Violininstrument med altstämma.  (ALLFO)"@sv ;
     skos:exactMatch koko:p9575 ,
         yso:p14228 ;
     skos:closeMatch lcsh:sh85143429 ,
         <http://www.wikidata.org/entity/Q80284> ;
     skos:related suso:s48829 ;
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m2683> ; #  "alttoviulisti" 
+    skos:definition "Viuluperheen alttoääninen viulu.  (YSO)"@fi ,
+        "Violininstrument med altstämma.  (ALLFO)"@sv ;
     dct:created "1989-01-01"^^xsd:date ;
-    dct:modified "2024-04-19"^^xsd:date .
+    dct:modified "2026-11-27"^^xsd:date .
 
 suso:s9672
     a skos:Concept ,
@@ -676,15 +712,17 @@ suso:s9672
         "tuba"@sv ,
         "tuba"@en ,
         "tuba"@se ;
-    skos:definition "Matalaääninen vaskipuhallin, jossa on joko pumppu- tai sylinteriventtilit. (YSO)"@fi ,
-        "Bleckblåsinstrument med lågt ljud, som har antingen pump- eller cylinderventiler. (ALLFO)"@sv ;
     skos:exactMatch koko:p9672 ,
-        yso:p13372 ;
+        yso:p13372 ,
+        fmpo:01147 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:01147>;
     skos:closeMatch lcsh:sh85138369 ,
         <http://www.wikidata.org/entity/Q131168> ;
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m4132> ; # "tuubansoittaja", "tubaist"
+    skos:definition "Matalaääninen vaskipuhallin, jossa on joko pumppu- tai sylinteriventtilit. (YSO)"@fi ,
+        "Bleckblåsinstrument med lågt ljud, som har antingen pump- eller cylinderventiler. (ALLFO)"@sv ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-10-11"^^xsd:date .
+    dct:modified "2026-11-27"^^xsd:date .
 
 suso:s10470
     a skos:Concept ,
@@ -695,26 +733,28 @@ suso:s10470
         "harpa"@sv ,
         "harp"@en ,
         "hárpá"@se ;
+    skos:exactMatch koko:p10470 ,
+        yso:p16638 ,
+        fmpo:00398 , 
+        <http://urn.fi/urn:nbn:fi:au:seko:00398> ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/3285> ,
+        <http://www.wikidata.org/entity/Q47369> ,
+        <https://id.loc.gov/authorities/sh85058984> ,
+        <https://id.loc.gov/authorities/performanceMediums/mp2013015325> ;
+    suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m4142> ; # "harpunsoittaja"
     skos:definition "Kielisoitin, jonka pystysuunnassa pingotettuja kieliä näppäillään käsillä molemmin puolin. Harpulla on useita rakenteeltaan erilaisia muunnoksia. (YSO)"@fi ,
         "Stränginstrument som spelas genom att man knäpper för hand på bägge sidorna av vertikalt spända strängar. Det finns flera varianter av harpa med olika byggnad. (ALLFO)"@sv ;
     skos:note "Yleisnimi harppusoittimille, mutta yleensä termillä tarkoitetaan eurooppalaisessa taidemusiikissa käytettäviä harppuja. Pienikokoinen kelttikulttuuriin liittyvä harppusoitin on kelttiläinen harppu. Taidemusiikissa käytetään lyhenteitä ar, arp, Hfe ja hp. (SEKO)"@fi ;
-    skos:exactMatch koko:p10470 ,
-        yso:p16638 ;
-    skos:closeMatch <http://urn.fi/urn:nbn:fi:au:seko:00398> ,
-        <http://www.mimo-db.eu/InstrumentsKeywords/3285> ,
-        <http://www.wikidata.org/entity/Q47369> ,
-        <https://id.loc.gov/authorities/sh85058984> ;
-    suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m4142> ; # "harpunsoittaja"
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2026-11-18"^^xsd:date .
+    dct:modified "2026-11-27"^^xsd:date .
 
 suso:s10771
     a skos:Concept ,
         mao-meta:Concept ,
         yso-meta:Concept ;
     skos:inScheme suso: ;
-    skos:broader suso:s16043 ;
-    skos:broader suso:s16786 ;
+    skos:broader suso:s16043 ,
+        suso:s16786 ;
     skos:prefLabel "jouhikko"@fi ,
         "stråkharpa"@sv ,
         "jouhikko"@en ;
@@ -723,16 +763,20 @@ suso:s10771
         "jouhikas"@fi ,
         "kanteleharpa"@sv ,
         "bowed harp"@en ;
+    skos:exactMatch koko:p10771 ,
+        koko:p39825,
+        <http://www.yso.fi/onto/mao/p1902> ,
+        yso:p14167 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00443> ,
+        fmpo:00443 ;
+    skos:closeMatch lcsh:sh93005609 ,
+        <https://id.loc.gov/authorities/performanceMediums/mp2013015364> ,
+        <http://www.wikidata.org/entity/Q1709776> ;
     skos:definition "Suomessa ja Karjalassa käytetty jousella soitettava yleensä 2–4-kielinen lyyra, jonka läheisin sukulainen on talharpa. (YSO)"@fi ,
         "Lyrinstrument med 2-4 strängar som spelas med stråke. Använt i bl.a. Finland och Karelen och närmast besläktad med talharpa. (ALLFO)"@sv ;
-    skos:exactMatch koko:p10771 ,
-        <http://www.yso.fi/onto/mao/p1902> ,
-        yso:p14167 ;
-    skos:closeMatch lcsh:sh93005609 ,
-        <http://urn.fi/urn:nbn:fi:au:seko:00443> ,
-        <http://www.wikidata.org/entity/Q1709776> ;
+    rdfs:seeAlso <https://web.uniarts.fi/jouhikko/> ;
     dct:created "1990-11-02"^^xsd:date ;
-    dct:modified "2026-11-18"^^xsd:date .
+    dct:modified "2026-11-27"^^xsd:date .
 
 suso:s10847
     a skos:Concept ,
@@ -745,16 +789,18 @@ suso:s10847
         "viola da gamba"@se ;
     skos:altLabel "gamba"@fi ,
         "gamba"@sv ;
-    skos:definition "Otenauhallinen yleensä kuusi- tai seitsemänkielinen varsinkin renessanssin ja barokin aikana käytetty jousisoitin, jota valmistettiin eri kokoina. Varsinkin Englannissa eri korkuiset viola da gambat soittivat yhdessä ns. consort-musiikkia. (YSO)"@fi ,
-        "Stränginstrument med vanligen sex eller sju strängar, tillverkat i olika storlekar, använt särskilt under renässansen och barocken. (ALLFO)"@sv ;
     skos:exactMatch koko:p10847 ,
-        yso:p18069 ;
+        yso:p18069 ,
+        fmpo:01185 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:01185>;
     skos:closeMatch lcsh:sh85143457 ,
         <http://urn.fi/urn:nbn:fi:au:seko:01185> ,
         <http://www.mimo-db.eu/InstrumentsKeywords/3604> ;
     skos:related suso:s5557 ;
+    skos:definition "Otenauhallinen yleensä kuusi- tai seitsemänkielinen varsinkin renessanssin ja barokin aikana käytetty jousisoitin, jota valmistettiin eri kokoina. Varsinkin Englannissa eri korkuiset viola da gambat soittivat yhdessä ns. consort-musiikkia. (YSO)"@fi ,
+        "Stränginstrument med vanligen sex eller sju strängar, tillverkat i olika storlekar, använt särskilt under renässansen och barocken. (ALLFO)"@sv ;
     dct:created "2003-03-05"^^xsd:date ;
-    dct:modified "2026-11-18T15:59:35+02:00"^^xsd:dateTime .
+    dct:modified "2026-11-27"^^xsd:date .
 
 suso:s11435
     a skos:Concept ,
@@ -766,21 +812,20 @@ suso:s11435
         "recorder (flute instruments)"@en ,
         "blohkkaflöita"@se ;
     skos:altLabel "beak flute"@en ;
-    skos:definition "Päästä puhallettava tulppakanavahuilu, jossa on yksi peukaloaukko ja yleensä seitsemän sormiaukkoa. (YSO)"@fi ,
-        "Typ av spaltflöjt med näbbformat munstycke, ett tumhål och vanligen sju fingerhål. (ALLFO)"@sv ;
     skos:exactMatch koko:p11435 ,
-        yso:p10305 ;
+        yso:p10305 ,
+        fmpo:00704	;
     skos:closeMatch lcsh:sh85111889 ,
         <http://urn.fi/urn:nbn:fi:au:seko:00704> ,
         <http://www.mimo-db.eu/InstrumentsKeywords/4039> ,
         <http://www.wikidata.org/entity/Q187851> ;
     skos:related suso:s37023 ;
+    skos:definition "Päästä puhallettava tulppakanavahuilu, jossa on yksi peukaloaukko ja yleensä seitsemän sormiaukkoa. (YSO)"@fi ,
+        "Typ av spaltflöjt med näbbformat munstycke, ett tumhål och vanligen sju fingerhål. (ALLFO)"@sv ;
     dct:created "1987-01-01"^^xsd:date ;
     dct:modified "2026-11-19"^^xsd:date .
 
 suso:s11455
-    # skos:relatedMatch <http://www.yso.fi/onto/koko/p88096> ;  (commented out in source)
-    # <http://www.yso.fi/onto/koko/p88096> rdfs:label "luuttumusikki"@fi .  (commented out in source)
     a skos:Concept ,
         yso-meta:Concept ;
     skos:inScheme suso: ;
@@ -788,16 +833,17 @@ suso:s11455
     skos:prefLabel "luuttu"@fi ,
         "luta"@sv ,
         "lute"@en ;
-    skos:definition "Pyöreäpohjainen, kaksoiskielin varustettu näppäilysoitin. (YSO)"@fi ,
-        "Knäppinstrument med rund botten och försett med dubbelsträngar. (ALLFO)"@sv ;
     skos:exactMatch koko:p11455 ,
         yso:p13275 ;
     skos:closeMatch lcsh:sh85078975 ,
         <http://urn.fi/urn:nbn:fi:au:seko:00622> ,
         <http://www.mimo-db.eu/InstrumentsKeywords/3394> ,
         <http://www.wikidata.org/entity/Q180733> ;
+    skos:relatedMatch <http://www.yso.fi/onto/koko/p88096> ; # "luuttumusikki"@fi 
+    skos:definition "Pyöreäpohjainen, kaksoiskielin varustettu näppäilysoitin. (YSO)"@fi ,
+        "Knäppinstrument med rund botten och försett med dubbelsträngar. (ALLFO)"@sv ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2026-11-18"^^xsd:date .
+    dct:modified "2026-11-27"^^xsd:date .
 
 suso:s12011
     a skos:Concept ,
@@ -823,15 +869,18 @@ suso:s12011
     skos:hiddenLabel "vaskipuhallin"@fi ,
         "brass instrument"@en ,
         "veaikeboson"@se ;
-    skos:definition "Puhallinsoitin (aerofoni), jonka ääni syntyy soittajan puhaltaessa suukappaleeseen niin, että huulten väristessä alkaa myös puhaltimen putkessa oleva ilmapatsas värähdellä. Vaskipuhaltimet ovat usein metallisia, mutta ne voivat olla myös esimerkiksi puisia tai muovisia. (YSO)"@fi ,
-        "Blåsinstrument, vars ljud uppstår när instrumentalisten blåser i ett munstycke så att luften i instrumentets rör börjar vibrera när läpparna vibrerar. Bleckblåsinstrumenten är ofta gjorda i metall, men kan även vara av trä eller plast. (ALLFO)"@sv ;
     skos:exactMatch koko:p12011 ,
-        yso:p8070 ;
+        yso:p8070 ,
+        fmpo:01171 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:01171>;
     skos:closeMatch lcsh:sh85016448 ,
         <http://urn.fi/urn:nbn:fi:au:seko:01171> ,
         <http://www.wikidata.org/entity/Q180744> ;
+    skos:definition "Puhallinsoitin (aerofoni), jonka ääni syntyy soittajan puhaltaessa suukappaleeseen niin, että huulten väristessä alkaa myös puhaltimen putkessa oleva ilmapatsas värähdellä. Vaskipuhaltimet ovat usein metallisia, mutta ne voivat olla myös esimerkiksi puisia tai muovisia. (YSO)"@fi ,
+        "Blåsinstrument, vars ljud uppstår när instrumentalisten blåser i ett munstycke så att luften i instrumentets rör börjar vibrera när läpparna vibrerar. Bleckblåsinstrumenten är ofta gjorda i metall, men kan även vara av trä eller plast. (ALLFO)"@sv ;
+    skos:scopeNote "Yleisnimitys puhallinsoittimille, jotka on perinteisesti valmistettu messingistä tai muusta vastaavasta metallista."@fi ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2026-11-19"^^xsd:date .
+    dct:modified "2026-11-27"^^xsd:date .
 
 suso:s12335
     a skos:Concept ,
@@ -851,16 +900,16 @@ suso:s12335
         "compression reed organ"@en ,
         "reed organ"@en ,
         "suction reed organ"@en ;
-    skos:definition "Urkujen sukuinen kosketinsoitin, jossa on yksinomaan resonaattorittomia läpilyöviä kieliäänikertoja (vapaalehdyköitä). Harmoni toimii polkimilla työstettävästä palkeistosta saatavalla paine- tai imuilmalla. (YSO)"@fi ,
-        "Tangentinstrument besläktat med orgel, som fungerar med tryck- eller sugluft som fås från bälgar som bearbetas med pedaler. (ALLFO)"@sv ;
     skos:exactMatch koko:p12335 ,
-        yso:p16545 ;
+        yso:p16545 ,
+        fmpo:00394,
+        <http://urn.fi/urn:nbn:fi:au:seko:00394>;
     skos:closeMatch lcsh:sh85112159 ,
         <http://www.wikidata.org/entity/Q12460259> ;
+    skos:definition "Urkujen sukuinen kosketinsoitin, jossa on yksinomaan resonaattorittomia läpilyöviä kieliäänikertoja (vapaalehdyköitä). Harmoni toimii polkimilla työstettävästä palkeistosta saatavalla paine- tai imuilmalla. (YSO)"@fi ,
+        "Tangentinstrument besläktat med orgel, som fungerar med tryck- eller sugluft som fås från bälgar som bearbetas med pedaler. (ALLFO)"@sv ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-11-09"^^xsd:date ;
-    dct:modified "2026-10-07"^^xsd:date ;
-    dct:modified "2026-11-19"^^xsd:date .
+    dct:modified "2026-11-27"^^xsd:date .
 
 suso:s12557
     a skos:Concept ,
@@ -1267,33 +1316,43 @@ suso:s18021
         "ksylofona"@se ;
     skos:altLabel "xylorimba"@fi ,
         "xylorimba"@sv ;
-    skos:definition "Eri taajuuksilla soivista puu-, bambu- tai synteettisistä palikoista valmistettu lyömäsoitin. (YSO)"@fi ,
-        "Slaginstrument med stämda stavar eller plattor tillverkade av trä, bambu eller syntetiska material som anslås med klubbor. (ALLFO)"@sv ;
     skos:exactMatch koko:p18021 ,
-        yso:p12710 ;
+        yso:p12710 ,
+        fmpo:00552 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00552>;
     skos:closeMatch lcsh:sh85148860 ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015810> ,
         <http://www.wikidata.org/entity/Q165666> ;
+    skos:definition "Eri taajuuksilla soivista puu-, bambu- tai synteettisistä palikoista valmistettu lyömäsoitin. (YSO)"@fi ,
+        "Resonaattoriputkilla varustettuja ksylofoneja kutsutaan marimboiksi. Modernin länsimaisen, metalliputkin varustetun marimban nimitys on vibrafoni. (SEKO)"@fi ,
+        "Slaginstrument med stämda stavar eller plattor tillverkade av trä, bambu eller syntetiska material som anslås med klubbor. (ALLFO)"@sv ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-04-05"^^xsd:date .
+    dct:modified "2026-11-27"^^xsd:date .
 
 suso:s18176
     a skos:Concept ,
         yso-meta:Concept ;
     skos:inScheme suso: ;
     skos:broader suso:s14424 ;
-    skos:prefLabel "panhuilu"@fi ,
-        "panflöjt"@sv ,
+    skos:prefLabel "panhuilut"@fi ,
+        "panflöjter"@sv ,
         "panpipes"@en ;
-    skos:hiddenLabel "panpipe"@en ;
-    skos:definition "Eripituisista putkista rakennettu puhallinsoitin, josta on olemassa useita muunnoksia eri musiikkikulttuureissa. (YSO)"@fi ,
-        "Blåsinstrument byggt av olika långa rör, som det finns olika variationer av i olika musikkulturer. (ALLFO)"@sv ;
+    skos:hiddenLabel  "panhuilu"@fi ,
+        "panflöjt"@sv ,
+        "panpipe"@en ;
     skos:exactMatch koko:p18176 ,
-        yso:p15131 ;
+        yso:p15131 ,
+        fmpo:00749 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00749>;
     skos:closeMatch lcsh:sh85097479 ,
+        <https://id.loc.gov/authorities/performanceMediums/mp2013015528> ,
         <http://www.wikidata.org/entity/Q218802> ;
     skos:related suso:s37023 ;
+    skos:definition "Eripituisista putkista rakennettu puhallinsoitin, josta on olemassa useita muunnoksia eri musiikkikulttuureissa. (YSO)"@fi ,
+        "Blåsinstrument byggt av olika långa rör, som det finns olika variationer av i olika musikkulturer. (ALLFO)"@sv ;
+    skos:scopeNote "Known also as antara (Amerindian name for Peruvian panpipes), under nai (Romanian panpipes) and under pan‐pipes (Pandean Pipes, Syrinx) (LCMPT)"@en ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date .
+    dct:modified "2026-11-27"^^xsd:date .
 
 suso:s18620
     a skos:Concept ,
@@ -1309,10 +1368,16 @@ suso:s18620
     skos:definition "Erityisesti populaarimusiikissa käytetty bassosoitin, joka oli alun perin akustinen kitarasoitin. Bassokitaran äänen vahvistamiseksi kehitettiin sähköbasso. (YSO)"@fi ,
         "Basinstrument som från början var ett akustiskt gitarrinstrument och som används särskilt i populärmusik. För att förstärka basgitarrens ljud utvecklades elbas. (ALLFO)"@sv ;
     skos:exactMatch koko:p18620 ,
-        yso:p2666 ;
+        yso:p2666 ,
+        fmpo:00119 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00119> ;
     skos:closeMatch lcsh:sh85012161 ,
-        <http://www.wikidata.org/entity/Q46185> ;
+        <http://www.wikidata.org/entity/Q46185> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015003> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015067> ;
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m2880> ;  # basisti
+    skos:definition "Erityisesti populaarimusiikissa käytetty bassosoitin, joka oli alun perin akustinen kitarasoitin. Bassokitaran äänen vahvistamiseksi kehitettiin sähköbasso. (YSO)"@fi ,
+        "Basinstrument som från början var ett akustiskt gitarrinstrument och som används särskilt i populärmusik. För att förstärka basgitarrens ljud utvecklades elbas. (ALLFO)"@sv ;
     dct:created "1987-01-01"^^xsd:date ;
     dct:modified "2023-07-05"^^xsd:date .
 
@@ -1330,16 +1395,32 @@ suso:s30681
         "gitarr"@sv ,
         "guitar"@en ,
         "gitárra"@se ;
-    skos:definition "Yleensä kuusikielinen näppäilysoitin, jota voidaan soittaa myös rämpyttäen. Perinteisessä klassisessa kitarassa on ääntä vahvistava puinen kaikukoppa. Kitaralla on useita muunnoksia, joista osa on sähköisesti vahvistettuja ja osassa kielet ja rakenne ovat erilaiset. (YSO)"@fi ,
-        "Knäppinstrument, vanligen med sex strängar, och i den traditionella klassiska versionen med en ljudförstärkande resonanslåda i trä. Det finns olika varianter, av vilka en del är elektriskt förstärkta. (ALLFO)"@sv ;
+    skos:altLabel "chitarra (kitara)"@fi ,
+        "guitarra (kitara)"@fi ,
+        "viola (kitara)"@fi ,
+        "gitarr"@sv ,
+        "Gitarre"@de ,
+        "guitare"@fr ,
+        "chitarrra"@it ,
+        "violão"@pt ,
+        "acoustic guitar"@en,
+        "classical guitar"@en, 
+        "flat-top guitar"@en ;
     skos:exactMatch koko:p30681 ,
-        yso:p2667 ;
+        yso:p2667 ,
+        fmpo:00504 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00504> ;
     skos:closeMatch lcsh:sh85057803 ,
-        <http://www.wikidata.org/entity/Q6607> ;
-    skos:related suso:s81082 ;
-    skos:relatedMatch <http://www.yso.fi/onto/koko/p81082> , # "slide-kitara"
+        <http://www.wikidata.org/entity/Q6607> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015306> ;
+    skos:relatedMatch <http://www.yso.fi/onto/koko/p81082> , # "slide-kitara soittotyyli"
         <http://www.yso.fi/onto/koko/p72704> ; # "ilmakitara"
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m3080> ;   # "kitaristi"
+    skos:definition "Yleensä kuusikielinen näppäilysoitin, jota voidaan soittaa myös rämpyttäen. Perinteisessä klassisessa kitarassa on ääntä vahvistava puinen kaikukoppa. Kitaralla on useita muunnoksia, joista osa on sähköisesti vahvistettuja ja osassa kielet ja rakenne ovat erilaiset. (YSO)"@fi ,
+        "Knäppinstrument, vanligen med sex strängar, och i den traditionella klassiska versionen med en ljudförstärkande resonanslåda i trä. Det finns olika varianter, av vilka en del är elektriskt förstärkta. (ALLFO)"@sv ,
+        "A string instrument of the lute family, plucked or strummed, and normally with frets along the fingerboard. (LCMPT/Grove)"@en ;
+    skos:scopeNote "Termillä tarkoitetaan klassista, ns. espanjalaismallista, kuusikielistä akustista kitaraa. Termiä käytetään myös yleisnimityksenä samankaltaisille näppäilysoittimille. Sähkökitaraa pidetään tässä luettelossa itsenäisenä soittimena. (SEKO)"@fi,
+        "Close variations include the flamenco guitar, which is lighter weight and has the strings closer to the frets and the arched-top guitar, altered to produce more volume) (LCMPT/Grove)"@en ;
     dct:created "1987-01-01"^^xsd:date ;
     dct:modified "2023-06-23"^^xsd:date .
 
@@ -1364,18 +1445,20 @@ suso:s30792
         "trumma"@sv ,
         "drum"@en ,
         "rumbu"@se ;
-    skos:definition "Lyömäsoitin, jossa on kehyksen yli pingotettu kalvo. (YSO)"@fi ,
-        "Slaginstrument med membran spända över en ram. (ALLFO)"@sv ;
     skos:exactMatch koko:p30792 ,
         <http://www.yso.fi/onto/mao/p4881> ,
         <http://www.yso.fi/onto/tsr/p7941> ,
-        yso:p19062 ;
+        yso:p19062 ,
+        fmpo:00863 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00863>;
     skos:closeMatch lcsh:sh85039773 ,
         <http://www.wikidata.org/entity/Q11404> ;
     skos:relatedMatch <http://www.yso.fi/onto/koko/p93127> ; # "rumpumusiikki"
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m2411> ; # "rumpali"@fi, "trumslagare"@sv, "drummer"@en
+    skos:definition "Lyömäsoitin, jossa on kehyksen yli pingotettu kalvo. (YSO)"@fi ,
+        "Slaginstrument med membran spända över en ram. (ALLFO)"@sv ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-06-23"^^xsd:date .
+    dct:modified "2026-11-28"^^xsd:date .
 
 suso:s31266
     a skos:Concept ,
@@ -1383,28 +1466,32 @@ suso:s31266
         yso-meta:Concept ;
     skos:inScheme suso: ;
     skos:broader suso:s30792 ;
-    skos:broader suso:s48401 ;
     skos:prefLabel "noitarummut"@fi ,
-        "schamantrummor"@sv ,
+        "samiska trummor"@sv ,
         "Sami drums"@en ,
         "meavrresgárit"@se ;
-    skos:altLabel "shamaanirummut"@fi ,
+    skos:altLabel "nåjdtrummor"@sv,
         "lapptrummor"@sv ,
-        "shamantrummor"@sv ,
         "trolltrummor"@sv ,
         "Saami drums"@en ,
         "Sámi drums"@en ,
+        "rune drums"@en,
         "goavdát"@se ,
-        "govadasat"@se ;
-    skos:hiddenLabel "noitarumpu"@fi ,
-        "lapptrumma"@sv ,
-        "schamantrumma"@sv ,
-        "shamantrumma"@sv ,
-        "trolltrumma"@sv ,
-        "Sami drum"@en ,
+        "govadasat"@se ,
+        "kannus"@fi ,
+        "tambor_lapón"@es,
+        "tambour_sami"@fr,
+        "runebomme"@da,
+        "runebomme"@no ;
+    skos:hiddenLabel  "shamaanirummut"@fi ,
+        "šamaanirumpu"@fi, 
+        "nåjdtrumma"@sv,
+        "schamantrummor"@sv ,
+        "samisk trumma"@sv ,
+        "schamantrummor"@sv,
+        "Schamanentrommel"@de,
         "goavddis"@se ,
-        "govadas"@se ,
-        "meavrresgárri"@se ;
+        "gievrie"@se ;
     skos:exactMatch koko:p31266 ,
         <http://www.yso.fi/onto/mao/p4880> ,
         yso:p16259 ;
@@ -1414,8 +1501,7 @@ suso:s31266
         yso:p1252 , # "šamanismi"
         <http://www.yso.fi/onto/koko/p48401> ; # "kulttiesineet", "kultföremål", "cult objects"
     dct:created "1987-03-01"^^xsd:date ;
-    dct:modified "2023-02-25"^^xsd:date ;
-    dct:modified "2026-02-06"^^xsd:date .
+    dct:modified "2026-11-28"^^xsd:date .
 
 suso:s32104
     a skos:Concept ,
@@ -1451,12 +1537,6 @@ suso:s32104
         "instrument (musical)"@en ,
         "musical instrument"@en ,
         "čuojanas"@se ;
-    skos:definition "Väline, jonka avulla ihminen tuottaa musiikillisia ääniä."@fi ,
-        "Redskap med vilket människor producerar musikaliska ljud."@sv ;
-    skos:note "Sanastoon sisältyvät soittimien nimet löytyvät soitinryhmien yhteydestä. (YSO)"@fi ,
-        "De namn på instrument som ingår i vokabulären finns under instrumentgrupperna. (ALLFO)"@sv ;
-    rdfs:comment "Soittimien nimiä voi käyttää asiasanoina. (MAO)"@fi ,
-        "Namn på olika musikinstrument kan användas som ämnesord. (MAO)"@sv ;
     skos:exactMatch koko:p32104 ,
         mao:p274 ,
         yso:p7110 ;
@@ -1466,8 +1546,16 @@ suso:s32104
         <http://id.loc.gov/ontologies/bibframe/MusicInstrument> ;
     skos:broadMatch koko:p31786 ,
         yso:p2150 ;
+    skos:definition "Väline, jonka avulla ihminen tuottaa musiikillisia ääniä."@fi ,
+        "Redskap med vilket människor producerar musikaliska ljud."@sv ;
+    skos:note "Sanastoon sisältyvät soittimien nimet löytyvät soitinryhmien yhteydestä. (YSO)"@fi ,
+        "De namn på instrument som ingår i vokabulären finns under instrumentgrupperna. (ALLFO)"@sv ;
+    rdfs:comment "Soittimien nimiä voi käyttää asiasanoina. (MAO)"@fi ,
+        "Namn på olika musikinstrument kan användas som ämnesord. (MAO)"@sv ;
     skos:editorialNote "2026-11-23: Added closeMatch to bibframe class"@en ;
-    dct:modified "2026-11-23"^^xsd:date .
+    skos:relatedMatch <http://www.yso.fi/onto/yso/p1514> ; # soitinmusiikki
+    suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m2619> ; # soittaja
+    dct:modified "2026-11-28"^^xsd:date .
 
 suso:s32376
     a skos:Concept ,
@@ -1480,58 +1568,70 @@ suso:s32376
         "kantele"@sv ,
         "kantele"@en ,
         "gándil"@se ;
-    skos:definition "Suomalainen laatikkositrasoitin, jonka sukulaisia ovat mm. kandel, kandla, kanklès, kannel, kuokle ja pyngyr. Kanteleessa on puinen runko ja viisi tai useampia kieliä. (YSO)"@fi ,
-        "Finländskt cittrainstrument, med trästomme och fem eller flera strängar. (ALLFO)"@sv ;
+    skos:altLabel "Baltic psaltery"@en ,
+        "koulukantele"@fi ;
     skos:exactMatch koko:p32376 ,
         <http://www.yso.fi/onto/mao/p776> ,
         yso:p5855 ;
     skos:closeMatch lcsh:sh85071527 ,
         <http://www.wikidata.org/entity/Q145840> ;
+    skos:scopeNote "Kanteleen sukulaisia ovat mm. kandel, kandla, kanklès, kannel, kuokle ja pyngyr. (YSO)"@fi ;    
+    skos:definition "Suomalainen laatikkositrasoitin, jossa on puinen runko ja viisi tai useampia kieliä. (YSO)"@fi ,
+        "Finländskt cittrainstrument, med trästomme och fem eller flera strängar. (ALLFO)"@sv ;
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m3105>; # "kanteleensoittaja","kantelespelare","kantele player"
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-11-09"^^xsd:date .
+    dct:modified "2026-11-28"^^xsd:date .
 
 suso:s32538
     a skos:Concept ,
         mao-meta:Concept ,
         yso-meta:Concept ;
     skos:inScheme suso: ;
-    skos:broader suso:s8846 ;
+    skos:broader suso:s8846 ,
+        suso:s6220 ;
     skos:prefLabel "urut"@fi ,
         "orgel"@sv ,
         "organ (keyboard instruments)"@en ,
         "orgelat"@se ;
-    skos:definition "Koskettimistolla ohjattava puhallinsoitin, jolla on useita kooltaan ja tekniikaltaan vaihtelevia muunnelmia. (YSO)"@fi ,
-        "Blåsinstrument som styrs med tangenter och av vilket det finns varianter med olika storlekar och tekniker. (ALLFO)"@sv ;
     skos:exactMatch koko:p32538 ,
         <http://www.yso.fi/onto/mao/p6589> ,
-        yso:p16092 ;
+        yso:p16092 ,
+        fmpo:01167 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:01167> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015519>;
     skos:closeMatch lcsh:sh85095454 ;
     skos:related suso:s4114 ;
     skos:relatedMatch <http://www.yso.fi/onto/koko/p81456> ; # "urkumusiikki"
+    skos:definition "Koskettimistolla ohjattava puhallinsoitin, jolla on useita kooltaan ja tekniikaltaan vaihtelevia muunnelmia. (YSO)"@fi ,
+        "Blåsinstrument som styrs med tangenter och av vilket det finns varianter med olika storlekar och tekniker. (ALLFO)"@sv ;
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m2618> ; # "urkuri", "organist"
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-11-09"^^xsd:date .
+    dct:modified "2026-11-28"^^xsd:date .
 
 suso:s34071
     a skos:Concept ,
         mao-meta:Concept ,
         yso-meta:Concept ;
     skos:inScheme suso: ;
-    skos:broader suso:s16043 ;
+    skos:broader suso:s16043 ,
+        suso:s6437;
     skos:prefLabel "virsikantele"@fi ,
         "psalmodikon"@sv ,
         "psalmodikon"@en ;
     skos:altLabel "virsikannel"@fi ;
-    skos:definition "Pohjoismaissa 1800-luvun alkupuolella käyttöön otettu kirkkolaulun tason parantamiseksi kehitetty, jousella soitettava monokordi. Sittemmin soittimen käyttöalue on laajentunut. (YSO)"@fi ,
-        "Monokord som spelas med stråke och som utvecklades i Norden i början av 1800-talet för att förbättra nivån på kyrkosång. Senare har instrumentets användningsområde breddats. (ALLFO)"@sv ;
     skos:exactMatch koko:p34071 ,
         <http://www.yso.fi/onto/mao/p3958> ,
-        yso:p19300 ;
+        yso:p19300 ,
+        fmpo:01191, 
+        <http://urn.fi/urn:nbn:fi:au:seko:01191> ,
+        <http://www.mimo-db.eu/InstrumentsKeywords/4797> ;
     skos:closeMatch lcsh:sh96004213 ,
-        <http://www.wikidata.org/entity/Q3354977> ;
+        <http://www.wikidata.org/entity/Q3354977> ,
+        <https://dbpedia.org/page/Psalmodikon> ;
+    skos:definition "Pohjoismaissa 1800-luvun alkupuolella käyttöön otettu kirkkolaulun tason parantamiseksi kehitetty, jousella soitettava monokordi. Sittemmin soittimen käyttöalue on laajentunut. (YSO)"@fi ,
+        "Monokord som spelas med stråke och som utvecklades i Norden i början av 1800-talet för att förbättra nivån på kyrkosång. Senare har instrumentets användningsområde breddats. (ALLFO)"@sv ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date .
+    dct:modified "2026-11-28"^^xsd:date .
 
 suso:s34498
     a skos:Concept ,
@@ -1553,13 +1653,16 @@ suso:s34498
     skos:definition "1700-luvulla kehitetty kosketinsoitin, joka vakiintui 1800-luvulla länsimaisen taidemusiikin keskeiseksi soolosoittimeksi. (YSO)"@fi ,
         "Tangentinstrument utvecklat på 1700-talet, som etablerades som ett centralt soloinstrument inom västerländsk konstmusik på 1800-talet. (ALLFO)"@sv ;
     skos:exactMatch koko:p34498 ,
-        yso:p11690 ;
+        yso:p11690 ,
+        fmpo:00763,
+        <http://urn.fi/urn:nbn:fi:au:seko:00763>;
     skos:closeMatch lcsh:sh85101722 ,
-        <http://www.wikidata.org/entity/Q5994> ;
+        <http://www.wikidata.org/entity/Q5994> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015550> ;
     skos:relatedMatch <http://www.yso.fi/onto/koko/p81468> ; # "pianomusiikki"
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m2434> ; # "pianisti"
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-06-23"^^xsd:date .
+    dct:modified "2026-06-11"^^xsd:date .
 
 suso:s34625
     a skos:Concept ,
@@ -1583,7 +1686,9 @@ suso:s34625
         "Elektronisk apparat, numera vanligen datorstyrd, som används för att spela syntetiskt producerade ljud. (ALLFO)"@sv ;
     skos:exactMatch koko:p34625 ,
         <http://www.yso.fi/onto/oma/p541> ,
-        yso:p617 ;
+        yso:p617 ,
+        fmpo:01016 , 
+        <http://urn.fi/urn:nbn:fi:au:seko:01016>;
     skos:closeMatch lcsh:sh85131654 ,
         <http://www.wikidata.org/entity/Q163829> ;
     skos:related suso:s49100 ,
@@ -1592,6 +1697,8 @@ suso:s34625
         <http://www.yso.fi/onto/koko/p48797> , # "MIDI" tiedostomuoto
         <http://www.yso.fi/onto/koko/p93610> , # "äänisynteesi"
         <http://www.yso.fi/onto/koko/p31156> ; #  "elektroakustinen musiikki"
+    skos:definition "Elektroninen, nykyisin yleensä tietokoneen ohjaama laite, jonka avulla soitetaan synteettisesti tuotettuja ääniä. (YSO)"@fi ,
+        "Elektronisk apparat, numera vanligen datorstyrd, som används för att spela syntetiskt producerade ljud. (ALLFO)"@sv ;
     dct:created "1987-01-01"^^xsd:date ;
     dct:modified "2023-07-18"^^xsd:date .
 
@@ -1617,16 +1724,20 @@ suso:s35576
         "mekaniskt musikinstrument"@sv ,
         "musikautomat"@sv ,
         "automatic instrument"@en ;
-    skos:definition "Soitin, jossa mekaaninen koneisto tuottaa ennalta valmistellun ja valitun musiikin aina samalla tavalla. (YSO)"@fi ,
-        "Instrument med mekaniskt maskineri, som spelar musik som är gjord och vald på förhand och alltid på samma sätt. (ALLFO)"@sv ;
     skos:exactMatch koko:p35576 ,
         <http://www.yso.fi/onto/mao/p3391> ,
-        yso:p13528 ;
+        yso:p13528 ,
+        fmpo:00063 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00063> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015456>;
     skos:closeMatch lcsh:sh85089003 ,
         <http://www.wikidata.org/entity/Q1559267> ;
     skos:relatedMatch <http://www.yso.fi/onto/koko/p17034>  ; # "levyautomaatit"
+    skos:definition "Soitin, jossa mekaaninen koneisto tuottaa ennalta valmistellun ja valitun musiikin aina samalla tavalla. (YSO)"@fi ,
+        "Instrument med mekaniskt maskineri, som spelar musik som är gjord och vald på förhand och alltid på samma sätt. (ALLFO)"@sv ,
+        "An unspecified instrument whose sound is produced fully or partially through automated means. (LCMPT)"@en ;
     dct:created "1989-01-01"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date .
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s35958
     a skos:Concept ,
@@ -1640,17 +1751,20 @@ suso:s35958
         "fijuvla"@se ;
     skos:altLabel "fela"@sv ,
         "fiol"@sv ;
-    skos:definition "Nelikielinen jousisoitin ja viuluperheen sopraanokokoinen jäsen, jonka normaaliviritys on g–d'–a'–e''. (YSO)"@fi ,
-        "Stråkinstrument med fyra stängar och sopran i violinfamiljen, vars normalton är g–d'–a'–e''. (ALLFO)"@sv ;
     skos:exactMatch koko:p35958 ,
         <http://www.yso.fi/onto/mao/p6561> ,
-        yso:p19602 ;
+        yso:p19602 ,
+        fmpo:01193 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:01193>;
     skos:closeMatch lcsh:sh85143544 ,
         <http://www.wikidata.org/entity/Q8355> ;
     skos:relatedMatch <http://www.yso.fi/onto/koko/p81453> ; # "viulumusiikki"
     suso-meta:user <http://urn.fi/URN:NBN:fi:au:mts:m2458> ; # "viulisti"
+    skos:definition "Nelikielinen jousisoitin ja viuluperheen sopraanokokoinen jäsen, jonka normaaliviritys on g -d' -a'-e'. (YSO)"@fi ,
+        "Stråkinstrument med fyra stängar och sopran i violinfamiljen, vars normalton är g-d'-a'-e'. (ALLFO)"@sv ,
+        "Soprano member of the family of string instruments that includes the viola and cello) (LCMPT)"@en ;
     dct:created "1987-01-01"^^xsd:date ;
-    dct:modified "2023-06-23"^^xsd:date .
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s36074
     a skos:Concept ,
@@ -1661,13 +1775,17 @@ suso:s36074
     skos:prefLabel "viisikielinen kantele"@fi ,
         "femsträngad kantele"@sv ,
         "five-string kantele"@en ;
-    skos:definition "Pienikokoinen, viidellä kielellä varustettu kantele. (YSO)"@fi ,
-        "Liten kantele försedd med fem strängar. (ALLFO)"@sv ;
     skos:exactMatch koko:p36074 ,
         <http://www.yso.fi/onto/mao/p775> ,
-        yso:p20087 ;
+        yso:p20087 ,
+        fmpo:00005 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00005>;
+    skos:definition "Pienikokoinen, viidellä kielellä varustettu kantele. (YSO)"@fi ,
+        "Liten kantele försedd med fem strängar. (ALLFO)"@sv ;
+    suso-meta:user <http://www.wikidata.org/entity/Q57242717>,
+        <http://www.yso.fi/onto/koko/p55563> ;
     dct:created "1986-11-01"^^xsd:date ;
-    dct:modified "2020-09-15"^^xsd:date .
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s37017
     a skos:Concept ,
@@ -1679,14 +1797,16 @@ suso:s37017
         "säckpipa"@sv ,
         "bagpipe"@en ,
         "seahkkanjurggan"@se ;
-    skos:definition "Puhallinsoitin, jonka ääni syntyy joko puhalluspilliin puhaltamalla tai palkeiden kautta ilman siirtyessä säkkiin ja siitä soiviin pilleihin. (YSO)"@fi ,
+    skos:definition "Skalmeijatyyppinen puhallinsoitin, jonka ääni syntyy joko puhalluspilliin puhaltamalla tai palkeiden kautta ilman siirtyessä yleensä nahkaiseen säkkiin ja siitä soiviin pilleihin. (YSO)"@fi ,
         "Blåsinstrument vars ljud uppkommer antingen när man blåser i ett blåsrör, eller via bälgar då luft överförs till en säck och pipor som ljuder från den. (ALLFO)"@sv ;
     skos:exactMatch koko:p37017 ,
         <http://www.yso.fi/onto/mao/p272> ,
-        yso:p1626 ;
+        yso:p1626 ,
+        fmpo:01024 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:01024>;
     skos:closeMatch lcsh:sh85010971 ;
     dct:created "2003-04-29"^^xsd:date ;
-    dct:modified "2023-11-09"^^xsd:date .
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s37023
     a skos:Concept ,
@@ -1710,7 +1830,9 @@ suso:s37023
         "Träblåsinstrument som blåses från sidan, vanligen tillverkat av metall. (ALLFO)"@sv ;
     skos:exactMatch koko:p37023 ,
         <http://www.yso.fi/onto/mao/p4817> ,
-        yso:p10306 ;
+        yso:p10306 ,
+        fmpo:00417,
+        <http://urn.fi/urn:nbn:fi:au:seko:00417>;
     skos:closeMatch lcsh:sh85049452 ,
         <http://www.wikidata.org/entity/Q11405> ;
     skos:related suso:s11435 ,
@@ -1731,20 +1853,24 @@ suso:s37379
     skos:altLabel "postal horns"@en ;
     skos:hiddenLabel "postitorvi"@fi ,
         "post horn"@en ;
-    skos:definition "Pienikokoinen vaskipuhallinsoitin, jolla voidaan soittaa vain luonnonsäveliä. (seko)"@fi ;
+    skos:definition "Pienikokoinen vaskipuhallinsoitin, jolla voidaan soittaa vain luonnonsäveliä. (seko)"@fi ,
+        "A small brass instrument used in the past by postillions and guards on mail coaches to announce the arrivals and departures and to call attention en route. (LCMPT/Grove)"@en ;
     skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/4129> ,
         koko:p37379 ,
-        <http://www.yso.fi/onto/mao/p4026> ;
-    skos:closeMatch <https://urn.fi/urn:nbn:fi:au:seko:00797> ;
+        <http://www.yso.fi/onto/mao/p4026> ,
+        fmpo:00797 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00797>;
+    skos:closeMatch <https://urn.fi/urn:nbn:fi:au:seko:00797> ,
+        <http://www.mimo-db.eu/InstrumentsKeywords/4129>,
+        <https://dbpedia.org/page/Post_horn> ;
     rdfs:seeAlso <https://fi.wikipedia.org/wiki/Postitorvi> ;
-    dct:modified "2026-11-18"^^xsd:date .
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s38039
     a skos:Concept ,
         mao-meta:Concept ;
     skos:inScheme suso: ;
     skos:broader suso:s49147 ;
-    skos:broader suso:s92673 ;
     skos:prefLabel "kukkopillit"@fi ,
         "lergökar"@sv ,
         "rooster whistles"@en ;
@@ -1753,11 +1879,13 @@ suso:s38039
         "lergök"@sv ,
         "cock whistles"@en ,
         "rooster whistle"@en ;
-    skos:definition "Suljettu astiahuilu, poltetusta savesta valmistettu rakenteeltaan yksinkertainen okariina. Eurooppalainen linnun muotoinen kansanperinnesoitin ja koriste-esine."@fi ;
+    skos:definition "Suljettu astiahuilu, poltetusta savesta valmistettu rakenteeltaan yksinkertainen okariina. Eurooppalainen linnun muotoinen kansanperinnesoitin ja koriste-esine."@fi ,
+        "En enkel kärlflöjt - ocarina gjord av keramik vars alla fingerhålen är lika stora. Ett europeiskt fågelformat folkinstrument och dekorativt föremål."@sv ,
+        "A closed vessel flute - ocarina made of clay with equal sized fingerholes. A European folk instrument shaped like a bird, which also serves as a decorative object."@en ;
     skos:exactMatch <http://www.wikidata.org/entity/Q11873228> ,
         koko:p38039 ,
         <http://www.yso.fi/onto/mao/p3617> ;
-    dct:modified "2026-11-16"^^xsd:date .
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s38333
     a skos:Concept ,
@@ -1783,11 +1911,13 @@ suso:s38333
         "mouth harp"@en ;
     skos:exactMatch koko:p38333 ,
         <http://www.yso.fi/onto/mao/p6421> ,
-        yso:p30231 ;
+        yso:p30231 ,
+        fmpo:00685 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00685>;
     skos:closeMatch lcsh:sh85070508 ,
         <http://www.wikidata.org/entity/Q185003> ;
     dct:created "2017-10-23"^^xsd:date ;
-    dct:modified "2023-10-11"^^xsd:date .
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s39815
     a skos:Concept ,
@@ -1802,17 +1932,13 @@ suso:s39815
         "crank organs"@en ,
         "roller organs"@en ;
     skos:exactMatch koko:p39815 ,
-        <http://www.yso.fi/onto/mao/p3390> .
-
-suso:s39825
-    # MERGE suso:s39825 with jouhikko suso:s10771
-    a skos:Concept ,
-        mao-meta:Concept ;
-    skos:inScheme suso: ;
-    skos:broader suso:s16043 ;
-    skos:prefLabel "jouhikantele"@fi ;
-    skos:exactMatch koko:p39825 ,
-        <http://www.yso.fi/onto/mao/p1902> .
+        <http://www.yso.fi/onto/mao/p3390> ,
+        fmpo:00795 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00795> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015060> ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q752638> ;
+    suso-meta:user <https://www.wikidata.org/wiki/Q18224494> ; # posetiivari
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s40092
     a skos:Concept ,
@@ -1822,74 +1948,110 @@ suso:s40092
     skos:prefLabel "tuohitorvet"@fi ,
         "näverlurar"@sv ,
         "birch trumpets"@en ;
-    skos:altLabel "tanotorvet"@fi ;
+    skos:altLabel "tanotorvet"@fi ,
+         "tanotorvi"@fi ,
+         "tuohitorvi"@fi,
+         "näverlur"@sv ,
+         "birch bark trumpets"@en, 
+         "birch trumpet"@en ;
     skos:exactMatch koko:p40092 ,
-        <http://www.yso.fi/onto/mao/p2965> ;
-    skos:related suso:s40732 ,
-        suso:s40948 .
+        fmpo:01143 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:01143> ,
+        <http://www.yso.fi/onto/mao/p2965> ,
+        <https://www.wikidata.org/wiki/Q12339842> ,
+        <http://www.mimo-db.eu/InstrumentsKeywords/4448> ; 
+    skos:definition "Tuohesta tehty puhallinsoitin."@fi,
+        "Ett traditionellt nordiskt instrument tillverkat av gran- eller furuträ klätt med näver. Formen var långsmal, vanligen konisk och ända till 1–2 m långt. (Wikipedia)"@sv ,
+        "Type of natural trumpet made of spruce covered with birch bark, known in Norway, Sweden, Finland, England, Denmark, Latvia, Lithuania, Belarus and Estonia. Even cruder and less durable versions were made of plain birch bark. (Wikipedia)"@en ;
+    skos:related <http://www.yso.fi/onto/yso/p38078> ,  # "pastoraalimusiikki"@fi
+        suso:s40948 ,
+        suso:s41346 ;
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s40330
     a skos:Concept ,
         mao-meta:Concept ;
     skos:inScheme suso: ;
     skos:broader suso:s40460 ;
-    skos:prefLabel "metsästystorvet"@fi ;
+    skos:prefLabel "metsästystorvet"@fi ,
+    "jakthorn"@sv,
+    "hunting horns"@en ;
+    skos:altLabel "signalhorn"@sv ,
+        "hunter's horn"@en ;
     skos:exactMatch koko:p40330 ,
-        <http://www.yso.fi/onto/mao/p144> .
+        <http://www.yso.fi/onto/mao/p144> ,
+        <http://www.wikidata.org/entity/Q1678302> , # jakthorn
+        <http://www.mimo-db.eu/InstrumentsKeywords/4138> ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1628293> , # bygelhorn 
+        <http://www.wikidata.org/entity/Q943488> ; # jägarhorn
+    skos:definition "Jakthorn är ett bleckblåsinstrument på vilket man vid jakt blåser jaktsignaler och är vanligtvis gjort av mässing. (Wikipedia)"@sv ,
+        "Type of horn instrument used by hunters for signalling. (Wikidata)"@en ;
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s40460
     a skos:Concept ,
         mao-meta:Concept ;
     skos:inScheme suso: ;
-    skos:broader suso:s6220 ;
+    skos:broader suso:s6220 ;  # kts  "trumpettisoittimet" fmpo:01118 & vaskipuhaltimet
     skos:narrower suso:s37379 ,
         suso:s40092 ,
         suso:s40330 ,
-        suso:s40732 ,
         suso:s40777 ,
         suso:s40948 ,
         suso:s41346 ;
-    skos:prefLabel "torvet"@fi ;
+    skos:prefLabel "torvet"@fi ,
+        "horn"@sv ,
+        "horns"@en ;
     skos:exactMatch koko:p40460 ,
-        <http://www.yso.fi/onto/mao/p145> .
-
-suso:s40732
-    a skos:Concept ,
-        mao-meta:Concept ;
-    skos:inScheme suso: ;
-    skos:broader suso:s40460 ;
-    skos:prefLabel "tanotorvet"@fi ;
-    skos:exactMatch koko:p40732 ,
-        <http://www.yso.fi/onto/mao/p2963> ;
-    skos:related suso:s40092 ,
-        suso:s40948 .
+        <http://www.yso.fi/onto/mao/p145> ,
+        fmpo:01118 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:01118> ,
+        <http://www.mimo-db.eu/InstrumentsKeywords/4116> ,
+        <http://www.wikidata.org/entity/Q1126540> ; # horn 
+    skos:definition "samlingsbenämning för diverse blåsmusikintrument och signalinstrument"@sv ,
+        "Family of curved or coiled lip-reed wind instruments (Wikidata)"@en ;
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s40777
     a skos:Concept ,
         mao-meta:Concept ;
     skos:inScheme suso: ;
-    skos:broader suso:s40460 ;
-    skos:prefLabel "rukoustorvet"@fi ;
+    skos:broader suso:s49109 ;  
+    skos:prefLabel "rukoustorvet"@fi ,
+        "bönehorn"@sv ,
+        "prayer horn"@en ;
     skos:exactMatch koko:p40777 ,
-        <http://www.yso.fi/onto/mao/p4027> .
+        <http://www.yso.fi/onto/mao/p4027> ;
+    skos:definition "Suora, puurunkoihen tuohella päällystetty puutrumpetti. (Finna/Satakunnan museo)."@fi, 
+        "Saattoi olla myös suurikokoisesta lehmän-, härän tai pukinsarvesta valmistettu sarvitrumpetti. (Minna Hokka)"@fi ,
+        "Straight wooden trumpet or a horn trumpet made of  ox or cow horn. (Minna Hokka)"@en ;
+    skos:scopeNote "A horn used to call out people for prayer. (Wiktionary). Not the same as Jewish shofar or Tibetan prayer horn."@en,
+        "Torvi, jolla kutsuttiin väkeä rukoushetkiin. (Finna/Satakunnan museo)"@fi ;
+    skos:related <https://suomenkansallismuseo.fi/esine/rukoustorvi/> ;
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s40948
     a skos:Concept ,
         mao-meta:Concept ;
     skos:inScheme suso: ;
-    skos:broader suso:s40460 ;
-    skos:prefLabel "luikut"@fi ;
+    skos:broader suso:s40460 ; 
+    skos:prefLabel "luikut"@fi ,
+        "luikku"@sv,
+        "luikkus"@en;
     skos:altLabel "luikurit"@fi ;
     skos:hiddenLabel "luikku"@fi ;
-    skos:definition "Pienikokoinen, suora, sormiaukoton puutrumpetti. (minnahokka.com)"@fi ;
-    skos:exactMatch <http://urn.fi/urn:nbn:fi:au:seko:00614> ,
-        koko:p40948 ,
-        <http://www.yso.fi/onto/mao/p2964> ;
-    skos:related suso:s40092 ,
-        suso:s40732 ,
+    skos:definition "Pienikokoinen, suora, sormiaukoton puutrumpetti. (minnahokka.com)"@fi ,
+        "Suomalainen tuohinauhalla päällystetty puinen puhallinsoitin."@fi ,
+        "Finnish small straight wooden trumpet without keyholes. (minnahokka.com)"@en ;
+    skos:exactMatch koko:p40948 ,
+        fmpo:00614 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00614> ,
+        <http://www.yso.fi/onto/mao/p2964>,
+        <http://www.wikidata.org/entity/Q117121799> ;
+    skos:related suso:s40092 , # tuohitorvet
         suso:s40777 ;
     rdfs:seeAlso <https://minnahokka.com/soittimet/trumpetit/puutrumpetit/sormiaukottomat-puutrumpetit/luikku.html> ;
-    dct:modified "2026-11-18"^^xsd:date .
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s41205
     a skos:Concept ,
@@ -1902,12 +2064,15 @@ suso:s41205
     skos:hiddenLabel "pilli"@fi ,
         "visselpipa"@sv ,
         "whistle"@en ;
-    skos:editorialNote "Labels added, broader changed."@fi ;
     skos:exactMatch lcsh:sh95005338 ,
         koko:p41205 ,
+        fmpo:00776 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00776> ,
         <http://www.yso.fi/onto/mao/p273> ;
     skos:closeMatch <http://www.wikidata.org/entity/Q204917> ;
-    dct:modified "2026-11-17"^^xsd:date .
+    skos:definition "Nimitystä käytetään monentyyppisistä puhallinsoittimista."@fi ,
+        "A short, usually high-pitched flute (edge aerophone), either without finger-holes or with no more than one. (LCMPT)"@en ;
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s41346
     a skos:Concept ,
@@ -1917,18 +2082,16 @@ suso:s41346
     skos:prefLabel "paimentorvet"@fi ,
         "vallhorn"@sv ,
         "shepherd's horns"@en ;
-    skos:altLabel "tuohitorvet"@fi ,
-        "herde-horn"@sv ,
-        "näverlur"@sv ;
-    skos:hiddenLabel "paimentorvi"@fi ,
-        "tuohitorvi"@fi ;
+    skos:altLabel "herde-horn"@sv ;
+    skos:hiddenLabel "paimentorvi"@fi ;
     skos:definition "Pikkutorvi (paimentorvi) on sormiaukollinen puutrumpetti. (minnahokka.com)"@fi ,
         "Yleensä tuohipäällysteinen kansanomainen puhallinsoitin. (Kotus)."@fi ,
         "Ett enkelt blåsinstrument för signaler och enkla melodier. (SO)"@sv ;
     skos:exactMatch koko:p41346 ,
         <http://www.yso.fi/onto/mao/p4029> ;
+    skos:related suso:s40092 ;
     dct:created "1997-12-04"^^xsd:date ;
-    dct:modified "2026-11-19"^^xsd:date .
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s48748
     a skos:Concept ,
@@ -1938,14 +2101,15 @@ suso:s48748
     skos:prefLabel "alppitorvi"@fi ,
         "alphorn"@sv ,
         "Alphorn"@en ;
-    skos:definition "Yksinkertainen paimentorvi (luonnonsäveltorvi), jota käytetään Alppien alueella. (YSO)"@fi ,
-        "Enkelt vallhorn som används i Alperna. (ALLFO)"@sv ;
     skos:exactMatch koko:p48748 ,
-        yso:p29787 ;
+        yso:p29787 ,
+        fmpo:00032 , <http://urn.fi/urn:nbn:fi:au:seko:00032>;
     skos:closeMatch lcsh:sh85003803 ,
         <http://www.wikidata.org/entity/Q685206> ;
+    skos:definition "Yksinkertainen paimentorvi (luonnonsäveltorvi), jota käytetään Alppien alueella. (YSO)"@fi ,
+        "Enkelt vallhorn som används i Alperna. (ALLFO)"@sv ;
     dct:created "1999-11-15"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date .
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s48770
     a skos:Concept ,
@@ -1956,33 +2120,41 @@ suso:s48770
         "kornett"@sv ,
         "cornet"@en ,
         "korneahtta"@se ;
-    skos:definition "Korkeaääninen trumpettisoitin. (YSO)"@fi ,
-        "Trumpetliknande bleckblåsinstrument med högt ljud. (ALLFO)"@sv ;
     skos:exactMatch koko:p48770 ,
-        yso:p29784 ;
-    skos:closeMatch lcsh:sh85032812 ;
+        yso:p29784 ,
+        fmpo:00540 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00540>;
+    skos:closeMatch lcsh:sh85032812 ,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3860> ,
+        <http://www.wikidata.org/entity/Q202027> ;
     skos:related suso:s17729 ;
+    skos:definition "Korkeaääninen trumpettisoitin. (YSO)"@fi ,
+        "Trumpetliknande bleckblåsinstrument med högt ljud. (ALLFO)"@sv ,
+        "An wind instrument popular in the 16th and 17th centuries that consists of a conical wooden pipe with finger holes and a cup mouthpiece."@en ;
     dct:created "1996-02-08"^^xsd:date ;
-    dct:modified "2023-08-11"^^xsd:date .
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s48771
     a skos:Concept ,
         yso-meta:Concept ;
     skos:inScheme suso: ;
-    skos:broader suso:s1190 ;
-    skos:broader suso:s8846 ;
+    skos:broader suso:s1190 ,
+        suso:s8846 ;
     skos:prefLabel "celesta"@fi ,
         "celesta"@sv ,
         "celesta"@en ,
         "celesta"@se ;
-    skos:definition "Kosketinsoitin, jossa on kielten asemasta teräslevyt. (YSO)"@fi ,
-        "Tangentinstrument som i stället för strängar har stålstavar.(ALLFO)"@sv ;
     skos:exactMatch koko:p48771 ,
-        yso:p30092 ;
+        yso:p30092 ,
+        fmpo:00191 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00191>;
     skos:closeMatch lcsh:sh85021624 ,
         <http://www.wikidata.org/entity/Q320341> ;
+    skos:definition "Kosketinsoitin, jossa on kielten asemasta teräslevyt. Patentoitu 1886 Pariisissa. (YSO)"@fi ,
+        "Tangentinstrument som i stället för strängar har stålstavar.(ALLFO)"@sv ,
+        "A metallophone and a keyboard instrument with metal sheets replacing strings. Patented in Paris 1886 (LCMPT)"@en ;
     dct:created "1996-02-07"^^xsd:date ;
-    dct:modified "2023-03-22"^^xsd:date .
+    dct:modified "2026-11-29"^^xsd:date .
 
 suso:s48776
     a skos:Concept ,
@@ -1997,17 +2169,20 @@ suso:s48776
         "steel drums"@sv ,
         "steelpan"@sv ,
         "steel pan"@en ;
+    skos:exactMatch koko:p48776 ,
+        yso:p29959 ,
+        fmpo:00984 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00984> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015675> ;
+    skos:closeMatch lcsh:sh94002502 ,
+        <http://www.wikidata.org/entity/Q6610630> ;
+    skos:relatedMatch <http://www.yso.fi/onto/koko/p81077>  ; # "steel-bändit"
     skos:definition "Trinidadilainen öljytynnyreistä viritetty rumpu, joita normaalissa soittotilanteessa on useampia eri sävelkorkeudelle viritettyinä \"steel band\" -yhtyeen soitettavana. (YSO)"@fi ,
         "Trumma gjord av oljefat och som vid normala speltillfällen används stämda till flera olika tonhöjder av en steel band-grupp. (ALLFO)"@sv ;
     skos:note "Steel pan -soittimista koostuvasta yhtyeestä käytetään käsitettä <a href='http://www.yso.fi/onto/yso/p29880'>steel bandit</a>.(YSO)"@fi ,
         "Om ensemble som består av steel pan-instrument används begreppet <a href='http://www.yso.fi/onto/yso/p29880'>steel band</a>. (YSO)"@sv ;
-    skos:exactMatch koko:p48776 ,
-        yso:p29959 ;
-    skos:closeMatch lcsh:sh94002502 ,
-        <http://www.wikidata.org/entity/Q6610630> ;
-    skos:relatedMatch <http://www.yso.fi/onto/koko/p81077>  ; # "steel-bändit"
     dct:created "1996-02-08"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date .
+    dct:modified "2026-11-30"^^xsd:date .
 
 suso:s48779
     a skos:Concept ,
@@ -2033,18 +2208,19 @@ suso:s48779
         "hammer dulcimer"@en ,
         "hammered dulcimer"@en ,
         "tympanon (hammered dulcimer)"@en ;
+    skos:exactMatch koko:p48779 ,
+        yso:p29807 ,
+        fmpo:00303 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00303> ;
+    skos:closeMatch lcsh:sh85039933 ,
+        <http://www.wikidata.org/entity/Q1588017> ,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3644> ;
     skos:definition "Vasaroilla soitettava laatikkositra. (YSO)"@fi ,
         "Lådcittra som spelas med klubbor. (ALLFO)"@sv ;
     skos:scopeNote "Ei pidä sekoittaa Appalachian dulcimeriin. (YSO)"@fi ,
         "Not to be confused with Appalachian dulcimer. (YSO)"@en ;
-    skos:exactMatch koko:p48779 ,
-        yso:p29807 ;
-    skos:closeMatch lcsh:sh85039933 ,
-        <http://www.wikidata.org/entity/Q1588017> ;
     dct:created "1996-02-07"^^xsd:date ;
-    dct:modified "2022-12-09"^^xsd:date ;
-    dct:modified "2026-04-09"^^xsd:date ;
-    dct:modified "2026-05-06"^^xsd:date .
+    dct:modified "2026-11-30"^^xsd:date .
 
 suso:s48788
     a skos:Concept ,
@@ -2054,16 +2230,29 @@ suso:s48788
     skos:prefLabel "flyygelitorvi"@fi ,
         "flygelhorn"@sv ,
         "flugelhorn"@en ;
-    skos:altLabel "fluegelhorn"@en ;
-    skos:definition "Kornetin sukuinen vaskipuhallinsoitin. (YSO)"@fi ,
-        "Bleckblåsinstrument släkt med kornett. (ALLFO)"@sv ;
+    skos:altLabel "fluegelhorn"@en ,
+        "bugle (flyygelitorvi)"@fi ,
+        "bugle à pistons"@fr ,
+        "bugle de pistons"@fr ,
+        "fiscorno"@it ,
+        "flicorno soprano"@it ,
+        "flugelhorn"@sv ,
+        "Flügelhorn"@de;
+    skos:hiddenLabel "flugelhorn"@de ;
     skos:exactMatch koko:p48788 ,
-        yso:p29951 ;
+        yso:p29951 ,
+        fmpo:00341 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00341> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015267> ;
     skos:closeMatch lcsh:sh85049361 ,
-        <http://www.wikidata.org/entity/Q382616> ;
+        <http://www.wikidata.org/entity/Q382616> ,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3881> ;
     skos:related suso:s17729 ;
+    skos:definition "Kornetin sukuinen vaskipuhallinsoitin. (YSO)"@fi ,
+        "Bleckblåsinstrument släkt med kornett. (ALLFO)"@sv ,
+        "alved brass instrument pitched in B with the same compass as the cornet. (LCMPT/Grove)"@en ;
     dct:created "1996-02-07"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date .
+    dct:modified "2026-11-30"^^xsd:date .
 
 suso:s48806
     a skos:Concept ,
@@ -2076,15 +2265,20 @@ suso:s48806
         "mbira"@se ;
     skos:altLabel "sormipiano"@fi ,
         "fingerpiano"@sv ,
-        "tumpiano"@sv ;
-    skos:definition "Afrikkalainen sormipiano. (YSO)"@fi ,
+        "tumpiano"@sv ,
+        "likembe"@fi ,
+        "mbila"@fi ,
+        "peukalopiano"@fi ;
+    skos:definition "Itäafrikkalainen idiofoneihin kuuluva soitin, eräänlainen sormipiano, joka muodostuu puisesta laudasta, jossa on metalliset koskettimet. (Wikipedia)"@fi,
         "Afrikanskt fingerpiano. (ALLFO)"@sv ;
     skos:exactMatch koko:p48806 ,
-        yso:p30050 ;
+        yso:p30050 ,
+        fmpo:00658 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00658>;
     skos:closeMatch lcsh:sh85082478 ,
         <http://www.wikidata.org/entity/Q1467960> ;
     dct:created "1996-02-09"^^xsd:date ;
-    dct:modified "2023-05-09"^^xsd:date .
+    dct:modified "2026-11-30"^^xsd:date .
 
 suso:s48829
     a skos:Concept ,
@@ -2099,12 +2293,16 @@ suso:s48829
     skos:definition "1600- ja 1700-luvuilla yleinen alttoviulun kaltainen soitin, joka kuitenkin muistuttaa ulkoisesti enemmän viola da gambaa. (YSO)"@fi ,
         "Vanligt instrument på 1600- och 1700-talet, liknande altviolin, men utseendemässigt ändå närmare viola da gamba. (ALLFO)"@sv ;
     skos:exactMatch koko:p48829 ,
-        yso:p29957 ;
+        yso:p29957 ,
+        fmpo:01183 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:01183>;
     skos:closeMatch lcsh:sh85143468 ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015773> ,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3608> ,
         <http://www.wikidata.org/entity/Q742180> ;
     skos:related suso:s9575 ;
     dct:created "1996-02-15"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date .
+    dct:modified "2026-11-30"^^xsd:date .
 
 suso:s48836
     a skos:Concept ,
@@ -2115,14 +2313,20 @@ suso:s48836
         "triangel"@sv ,
         "triangle (percussion instruments)"@en ,
         "triáŋgel"@se ;
-    skos:altLabel "triangel (musikinstrument)"@sv ;
+    skos:altLabel "triangel (musikinstrument)"@sv ,
+        "pimpparauta"@fi ,
+        "musical triangle"@en ;
+    skos:exactMatch koko:p48836 ,
+        yso:p30114 ,
+        fmpo:01111 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:01111> ,
+        <https://id.loc.gov/authorities/performanceMediums/mp2013015746> ;
+    skos:closeMatch lcsh:sh89003577 ,
+        <http://www.wikidata.org/entity/Q201735>;
     skos:definition "Metallinen lyömäsoitin (taivutettu metallitanko), joka on eri nimillä käytössä monissa musiikkikulttuureissa. (YSO)"@fi ,
         "Slaginstrument i metall (en böjd metallstav) som används under olika namn i många musikkulturer. (ALLFO)"@sv ;
-    skos:exactMatch koko:p48836 ,
-        yso:p30114 ;
-    skos:closeMatch lcsh:sh89003577 ;
     dct:created "1996-02-09"^^xsd:date ;
-    dct:modified "2023-10-11"^^xsd:date .
+    dct:modified "2026-11-30"^^xsd:date .
 
 suso:s48858
     a skos:Concept ,
@@ -2133,14 +2337,18 @@ suso:s48858
         "vevlira"@sv ,
         "hurdy-gurdy"@en ;
     skos:altLabel "organistrum"@en ;
-    skos:definition "Eurooppalainen jousisoitin, jossa ääni syntyy pyörittämällä puista kiekkoa kieliä vasten. Kielten äänenkorkeutta vaihdellaan koskettimistolla. Termiä \"lira\" käytetään usein sekä kampiliirasta että Balkanin alueella tunnetusta jousisoittimesta. (YSO)"@fi ,
-        "Europeiskt stråkinstrument, vars strängar fås att vibrera genom ett vevdrivet trähjul. Termen lira används ofta både om vevlira och om ett stråkinstrument från Balkanområdet. (ALLFO)"@sv ;
     skos:exactMatch koko:p48858 ,
-        yso:p29846 ;
+        yso:p29846 ,
+        fmpo:00462 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00462> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015347> ;
     skos:closeMatch lcsh:sh85063168 ,
         <http://www.wikidata.org/entity/Q207821> ;
+    skos:definition "Eurooppalainen jousisoitin, jossa ääni syntyy pyörittämällä puista kiekkoa kieliä vasten. Kielten äänenkorkeutta vaihdellaan koskettimistolla. Termiä \"lira\" käytetään usein sekä kampiliirasta että Balkanin alueella tunnetusta jousisoittimesta. (YSO)"@fi ,
+        "Europeiskt stråkinstrument, vars strängar fås att vibrera genom ett vevdrivet trähjul. Termen lira används ofta både om vevlira och om ett stråkinstrument från Balkanområdet. (ALLFO)"@sv ,
+        "European bowed string instrument, usually shaped like a viol, with a crank at the end opposite the pegbox. (LCSH)"@en;
     dct:created "1996-02-08"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date .
+    dct:modified "2026-11-30"^^xsd:date .
 
 suso:s48869
     a skos:Concept ,
@@ -2157,8 +2365,12 @@ suso:s48869
         "signálačuojanas"@se ;
     skos:exactMatch koko:p48869 ,
         yso:p30133 ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1381282> ;
+    skos:relatedMatch <http://id.loc.gov/authorities/subjects/sh85122402> ;
+    skos:definition "Musikinstrument som används för att kommunicera över ett större avstånd. (Wikipedia)"@sv ,
+        "A signal instrument is a musical instrument which is not only used for music as such, but also fit to give sound signals as a form of auditive communication. (Wikipedia)"@en ;
     dct:created "1996-02-08"^^xsd:date ;
-    dct:modified "2023-08-09"^^xsd:date .
+    dct:modified "2026-11-30"^^xsd:date .
 
 suso:s48875
     a skos:Concept ,
@@ -2176,11 +2388,15 @@ suso:s48875
     skos:definition "Afro- ja latinalaisamerikkalaisessa musiikissa yleensä pareittain käytettävä noin 90 cm korkea rumpu, jonka kolme eri kokoa ovat nimeltään quinto, conga ja tumba. (YSO)"@fi ,
         "Trumma som används, vanligen i par, i afro- och latinamerikansk musik och vars tre olika storlekar kallas quinto, conga och tumba. (ALLFO)"@sv ;
     skos:exactMatch koko:p48875 ,
-        yso:p29975 ;
+        yso:p29975 ,
+        fmpo:00239 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00239> ,
+        <https://id.loc.gov/authorities/performanceMediums/mp2013015172> ;
     skos:closeMatch lcsh:sh85031082 ,
-        <http://www.wikidata.org/entity/Q270200> ;
+        <http://www.wikidata.org/entity/Q270200> ,
+        <http://www.mimo-db.eu/InstrumentsKeywords/2529> ;
     dct:created "1996-02-07"^^xsd:date ;
-    dct:modified "2024-05-14"^^xsd:date .
+    dct:modified "2026-11-30"^^xsd:date .
 
 suso:s48881
     a skos:Concept ,
@@ -2193,14 +2409,14 @@ suso:s48881
         "birch bark instruments"@en ;
     skos:altLabel "birch-bark instruments"@en ;
     skos:hiddenLabel "tuohisoitin"@fi ,
-        "birch bark instrument"@en ,
         "birch-bark instrument"@en ;
     skos:definition "Tuohesta valmistetut soittimet. (YSO)"@fi ,
         "Instrument tillverkade av näver. (ALLFO)"@sv ;
     skos:exactMatch koko:p48881 ,
         yso:p29822 ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q142342681> ;            
     dct:created "1996-02-09"^^xsd:date ;
-    dct:modified "2022-12-03"^^xsd:date .
+    dct:modified "2026-11-30"^^xsd:date .
 
 suso:s48885
     a skos:Concept ,
@@ -2262,12 +2478,19 @@ suso:s48915
     skos:prefLabel "lehdykkäsoittimet"@fi ,
         "rörbladsinstrument"@sv ,
         "reed instruments"@en ;
+    skos:altLabel "lehdykkäpuhallinsoittimet"@fi ;
     skos:hiddenLabel "lehdykkäsoitin"@fi ,
+        "lehdykkäpuhallinsoitin"@fi ,
         "reed instrument"@en ;
     skos:exactMatch koko:p48915 ,
-        yso:p29882 ;
+        yso:p29882 , 
+        <http://urn.fi/urn:nbn:fi:au:seko:00587> ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q42896320> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015598> ;
+    skos:definition "Musical instruments in which an airstream is directed against a lamella which is thereby set into periodic vibration and interrupts the stream intermittently. (LCMPT)"@en ;
+    skos:scopeNote "Divided in two groups: double reed instruments and single reed instrument"@en ;
     dct:created "1996-02-08"^^xsd:date ;
-    dct:modified "2019-04-16"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s48951
     a skos:Concept ,
@@ -2279,11 +2502,14 @@ suso:s48951
         "bandoneon"@en ,
         "bandoneon"@se ;
     skos:exactMatch koko:p48951 ,
-        yso:p30124 ;
+        yso:p30124 ,
+        fmpo:00089 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00089> ,
+        <http://id.loc.gov/authorities/performanceMediums/mp2013015049> ;
     skos:closeMatch lcsh:sh85011492 ,
         <http://www.wikidata.org/entity/Q215032> ;
     dct:created "1996-02-07"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s48964
     a skos:Concept ,
@@ -2299,11 +2525,13 @@ suso:s48964
     skos:definition "Kreikkalainen pitkäkaulainen luuttusoitin. (YSO)"@fi ,
         "Långhalsat grekiskt lutinstrument. (ALLFO)"@sv ;
     skos:exactMatch koko:p48964 ,
-        yso:p29977 ;
+        yso:p29977 ,
+        fmpo:00174 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00174> ;
     skos:closeMatch lcsh:sh85016135 ,
         <http://www.wikidata.org/entity/Q322675> ;
     dct:created "1996-02-07"^^xsd:date ;
-    dct:modified "2023-07-20"^^xsd:date .
+    dct:modified "2026-11-26"^^xsd:date .
 
 suso:s49018
     a skos:Concept ,
@@ -2527,20 +2755,31 @@ suso:s49124
 
 suso:s49147
     a skos:Concept ,
-        yso-meta:Concept ;
+        yso-meta:Concept ,
+        mao-meta:Concept ;
     skos:inScheme suso: ;
-    skos:prefLabel "okariina"@fi ,
-        "okarina"@sv ,
+    skos:prefLabel "okariinat"@fi ,
+        "okarinor"@sv ,
+        "ocarinas"@en ;
+    skos:altLabel "okariina"@fi ,
+        "okariinot"@fi,
+        "okarina"@sv, 
+        "ockarina"@sv,
         "ocarina"@en ;
+    skos:broader suso:s6220 ,
+        suso:s14424 ;
+    skos:narrower suso:s38039 ;
+    skos:exactMatch koko:p49147 ,    
+        yso:p29885 ,
+        <https://www.wikidata.org/entity/Q187780> ; 
+    skos:closeMatch lcsh:sh85093790 ,
+        <http://urn.fi/urn:nbn:fi:au:seko:00719> ,
+        <http://www.yso.fi/onto/mao/p11109>  ; #  "okariinot"
     skos:definition "Useimmiten savesta valmistettu astiahuilu. (YSO)"@fi ,
         "Kärlflöjt, vanligen tillverkad av lera. (ALLFO)"@sv ;
-    skos:exactMatch koko:p49147 ,
-        yso:p29885 ;
-    skos:closeMatch lcsh:sh85093790 ,
-        <http://www.wikidata.org/entity/Q187780> ;
+    suso-meta:user <https://www.wikidata.org/entity/Q130757565> ; # "ocarnist"@en
     dct:created "1996-02-07"^^xsd:date ;
-    dct:modified "2023-02-08"^^xsd:date ;
-    <http://www.w3.org/2004/02/skos/core#broader:> suso:s14424 .
+    dct:modified "2023-02-08"^^xsd:date .
 
 suso:s49162
     a skos:Concept ,
@@ -2984,19 +3223,16 @@ suso:s92237
     skos:inScheme suso: ;
     skos:broader suso:s13512 ;
     skos:broader suso:s16043 ;
-    skos:prefLabel "taskuviulut"@fi ;
+    skos:prefLabel "taskuviulut"@fi , "pochettes"@en, "pochetter"@sv ;
+    skos:altLabel "tanssimestarinviulu"@fi, "pocket fiddle"@en, "sardino"@en , "sardino"@sv , "Taschengeige"@de ;
     skos:exactMatch koko:p92237 ,
-        <http://www.yso.fi/onto/mao/p11438> .
+        <http://www.yso.fi/onto/mao/p11438> ,
+        <https://www.wikidata.org/entity/Q1094813> ,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3571> ,
+        <http://id.loc.gov/authorities/subjects/sh85103646> ;
+    skos:closeMatch <https://id.loc.gov/authorities/performanceMediums/mp2013015568> ,
+        <http://urn.fi/urn:nbn:fi:au:seko:01068> .
 
-suso:s92673
-    a skos:Concept ,
-        mao-meta:Concept ;
-    skos:inScheme suso: ;
-    skos:broader suso:s6220 ;
-    skos:narrower suso:s38039 ;
-    skos:prefLabel "okariinot"@fi ;
-    skos:exactMatch koko:p92673 ,
-        <http://www.yso.fi/onto/mao/p11109> .
 
 suso:s93367
     a skos:Concept ,
@@ -3107,6 +3343,11 @@ suso:s97371
     dct:modified "2026-01-26"^^xsd:date .
 
 # SUSO-META SECTION FOR LOCAL CLASSES AND PROPERTIES
+
+suso-meta:Concept a skos:Concept ;
+    skos:prefLabel "SUSO-käsite"@fi , "SUSO-concept"@en, "SUSO-koncept"@sv .
+fmpo-meta:Concept a skos:Concept ;
+    skos:prefLabel "FMPO-käsite"@fi , "FMPO-concept"@en, "FMPO-koncept"@sv .
 
 suso-meta:user a rdf:Property ;
     rdfs:subPropertyOf skos:related ;

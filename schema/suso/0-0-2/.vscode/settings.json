@@ -1,0 +1,15 @@
+{
+    "mentor.shacl.validation": {
+        "profiles": {
+            "suso-ttl": {
+                "name": "suso.ttl",
+                "shapes": [
+                    "http://www.w3.org/ns/shacl#"
+                ],
+                "includeFiles": [
+                    "suso.ttl"
+                ]
+            }
+        }
+    }
+}
