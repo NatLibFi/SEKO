@@ -39,28 +39,15 @@ Read this documentation as web pages at [https://natlibfi.github.io/SEKO/](https
 
 **Go to** [previous activities log](./activitynotes.md)
 
-### 2026-11 NOVEMBER
-
-**Week 45**
-
-- Setting up the concept schema for suso: based on YSO and MAO data models. Starting the registration of the prefix a w3id.org.
-
-**Week 46**
-
-- Reading literature. Browsing for the traditional instruments and ontology editors.
-
-**Week 47**
-
-- [SWIB26](https://forum.swib.org/about) - Semantic Web In Libraries conference (online) 16-18. Nov. 2026
-- Testing [SkosPlay!](https://skos-play.sparna.fr/play/home) for visualization of the ontology hierarchy (and conversion of table to turtle format)
-
-**Week 48**
-
-- Created a preliminary suso: concept schema in turtle format with the 143 musical instruments of the KOKO ontology (concepts from YSO, MAOTAO, OMA) -- [schema/suso](./schema/suso/). Started entering suso: information to the Masterdata-table and restructuring it. Started planning the process to produce both ontologies from the same table sharing some of the properties.
+### 2026-12 DECEMBER
 
 **Week 49**
 
-- Continued updating the Masterdata table from the preliminary suso: ontology data.
+- Finished updating the Masterdata table from the preliminary suso: ontology data. Several columns were added for suso: use. Labels in the AltLabel rows are being moved to a single cell in the same rows with prefLabels and other metadata and then the extra rows are deleted. Finally, there would be only one row per concept. 
+- Finished the creation of the founding SUSO-ontology based on the musical instrumens in the KOKO ontology:  suso: [version 0-0-2 in turtle](./schema/suso/0-0-2/suso-2026-12-03-113700.ttl), including a [hierarchy listing](./schema/suso/0-0-2/suso-hierarchy.md).
+    - Note, that the turtle-file has the mappings to SEKO, KOKO, YSO, LCMPT, LCSH, MIMO, etc, and the annotation properties. The hierarchical list is available for prelimany browsing and error detection purposes. 
+- A comparison of properties for a "medium of performance" concept vs. "musical instrument" concept needs to be written. (same kind of comparison would be with LCMPT vs LCSH).
+- Decisions rules for which concepts and groups are to be included in each of the ontologies will be documented later.
 
 ## Background
 
