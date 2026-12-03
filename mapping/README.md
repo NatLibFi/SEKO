@@ -3,11 +3,13 @@ This folder contains external vocabularies and mappings between vocabularies
 ## LCMPT Library of Congress Medium of Performance Thesaurus
 - [LCMPT+broader+note.csv](./LCMPT+broader+note.csv)
 - [LCMPT-labels+URI.csv](./LCMPT-labels+URI.csv)
+- **903 prefLabels** and 1554 altLabels
 
 ## LCSH  Library of Congress Subject Headings
 
 - [LCSH-id+broader.csv](./LCSH-id+broader.csv)
 - [LCSH-labels+URI.csv](./LCSH-labels+URI.csv)
+- **884 prefLabels** and 1416 altLabels
 
 ## SEKO Finnish medium of performance thesaurus 
 - [SEKO3-relatedMatch-YKL.ttl](./SEKO3-relatedMatch-YKL.ttl)  --- YKL Finnish General Library Classification
