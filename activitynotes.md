@@ -4,6 +4,8 @@
 | <a href="./activitynotes.md#202608">Aug</a>
 | <a href="./activitynotes.md#202609">Sep</a>
 | <a href="./activitynotes.md#202610">Oct</a>
+| <a href="./activitynotes.md#202611">Nov</a>
+| <a href="./activitynotes.md#202612">Dec</a>
 
 ### 2023-01
 - First issuse created in January - By September issue nr. 49 was created.
@@ -151,3 +153,22 @@ https://id.nb.no/resource/vocab/instrumenter) (MARC code: musvok-ie). 80 out of 
 - Second funding application.
 
 ### <a id="202611">2026-11</a> NOVEMBER
+
+**Week 45**
+
+- Setting up the concept schema for suso: based on YSO and MAO data models. Starting the registration of the prefix a w3id.org.
+
+**Week 46**
+
+- Reading literature. Browsing for the traditional instruments and ontology editors.
+
+**Week 47**
+
+- [SWIB26](https://forum.swib.org/about) - Semantic Web In Libraries conference (online) 16-18. Nov. 2026
+- Testing [SkosPlay!](https://skos-play.sparna.fr/play/home) for visualization of the ontology hierarchy (and conversion of table to turtle format)
+
+**Week 48**
+
+- Created a preliminary suso: concept schema in turtle format with the 143 musical instruments of the KOKO ontology (concepts from YSO, MAOTAO, OMA) -- [schema/suso](./schema/suso/). Started entering suso: information to the Masterdata-table and restructuring it. Started planning the process to produce both ontologies from the same table sharing some of the properties.
+
+### <a id="202612">2026-12</a> DECEMBER 
