@@ -1,0 +1,294 @@
+# Finnish Musical Instrument Ontology (SUSO) – concept hierarchy
+
+Source: <https://raw.githubusercontent.com/NatLibFi/SEKO/refs/heads/main/schema/suso/0-0-2/suso-hierarchy.html> (schema/suso/0-0-2)
+
+Legend: `sNNNN` = concept ID (https://github.com/NatLibFi/SEKO/blob/main/schema/suso/sNNNN); *DEF* definition; *SN* scope note; *RT* related term; ↺ = concept already shown elsewhere (polyhierarchy), attributes omitted on repeats.
+
+- **musical instruments** `s32104`
+  - *note*: 2026-11-23: Added closeMatch to bibframe class
+  - **automatic instruments** `s35576`
+    - *DEF*: An unspecified instrument whose sound is produced fully or partially through automated means. (LCMPT)
+    - **pianola** `s49096`
+    - **barrel organ** `s49024`
+      - *DEF*: A small organ played chiefly by street musicians, in which a barrel with pins or staples is activated by a hand crank. (LCMPT)
+    - **barrel organs** `s39815`
+    - **music box** `s75903`
+      - *DEF*: Mechanical instrument in which tuned steel prongs (lamellae) are made to vibrate by contact with moving parts driven by a clockwork mechanism. (LCMPT)
+  - **scraping instruments** `s8347`
+  - **folk instruments** `s13512`
+    - **launeddas** `s81432`
+      - *DEF*: Traditional Sardinian woodwind instrument made of three pipes, each of which has an idioglot single reed. (Wikipedia)
+    - **Jew's harp** `s38333`
+    - **pochette** `s92237`
+      - *DEF*: Small type of violin formerly used by 17th century dancing-masters, and known in Eng. as a kit. It was designed to fit in the pocket. (Wikipedia)
+    - **birch bark flute** `s93367`
+      - *DEF*: Traditional Finno-Karelian and Ingrian pastoral flute. It is either coiled entirely from strips of spring birch bark or built with an alder/willow wooden core wrapped tightly in birch bark to keep it airtight.
+  - **stringed instruments** `s78417`
+    - *DEF*: An unspecified string instrument. For an unspecified string instrument played with a bow see [bowed string instrument]. (LCMPT)
+    - **bowed stringed instruments** `s16043`
+      - **viola** `s9575`
+        - *RT*: viola d'amore
+      - **nyckelharpa** `s86514`
+        - *DEF*: Bowed chordophone with a key mechanism, formerly known in England as [keyed fiddle]. As far as can be ascertained, first existed in Scandinavia. (LCMPT)
+      - **jouhikko** `s10771`
+      - **double bass** `s13624`
+        - *RT*: violone
+      - **cello** `s5557`
+        - *RT*: viola da gamba
+      - **pochette** `s92237` ↺
+      - **viola d'amore** `s48829`
+        - *RT*: viola
+      - **viola da gamba** `s10847`
+        - *RT*: cello
+      - **violone** `s48891`
+        - *DEF*: Double bass viol, the direct ancestor of the double bass. (LCMPT)
+        - *RT*: double bass
+      - **psalmodikon** `s34071`
+      - **violin** `s35958`
+        - *DEF*: Soprano member of the family of string instruments that includes the viola and cello) (LCMPT)
+    - **hurdy-gurdy** `s48858`
+      - *DEF*: European bowed string instrument, usually shaped like a viol, with a crank at the end opposite the pegbox. (LCSH)
+    - **plucked instruments** `s17095`
+      - **balalaika** `s15998`
+      - **banjo** `s4475`
+      - **bouzouki** `s48964`
+      - **domra** `s86494`
+        - *DEF*: Long-necked Russian, Belarusian and Ukrainian folk string instrument of the lute family and resembles the balalaika. (Wikidata)
+      - **harp instruments** `s4389`
+        - **harp** `s10470`
+      - **guitar** `s30681`
+        - *DEF*: A string instrument of the lute family, plucked or strummed, and normally with frets along the fingerboard. (LCMPT/Grove)
+        - *SN*: Close variations include the flamenco guitar, which is lighter weight and has the strings closer to the frets and the arched-top guitar, altered to produce more volume) (LCMPT/Grove)
+        - **acoustic guitar** `s51853`
+          - *DEF*: Guitar which does not require external amplification.
+          - **acoustic bass guitar** `s81440`
+            - *DEF*: An oversized four-string guitar tuned like the electric bass guitar. (LCMPT)
+            - *RT*: electric bass
+        - **bass guitar** `s18620`
+          - **acoustic bass guitar** `s81440` ↺
+          - **electric bass** `s81446`
+            - *DEF*: An electric guitar, usually with four heavy strings (LCSH)
+            - *RT*: acoustic bass guitar
+        - **Hawaiian guitar** `s49162`
+          - *DEF*: Hawaiian steel guitar (kīkā kila) played by using a sliding steel bar, instead of the fingers, in stopping or pressing the strings against the frets to produce the desired notes or tones. (LCMPT)
+          - *RT*: steel guitar
+        - **steel guitar** `s81126`
+          - *RT*: Hawaiian guitar
+          - **pedal steel guitar** `s96567`
+            - *DEF*: A steel guitar equipped with a pedal that allows for instantaneous change of tuning. (LCMPT)
+        - **electric guitar** `s887`
+          - **electric bass** `s81446` ↺
+      - **lute** `s11455`
+      - **lyre instruments** `s16786`
+        - **crwth** `s84511`
+          - *DEF*: A Welsh lyre that has been bowed since the 11th century. (LCMPT)
+        - **jouhikko** `s10771` ↺
+        - **lyre** `s6098`
+      - **mandolin** `s7844`
+      - **mbira** `s48806`
+      - **sitar** `s49124`
+        - *DEF*: Large, fretted long-necked lute; prominent instrument of the classical music of the Northern and Central regions of South Asia. (LCMPT)
+      - **zither instruments** `s9208`
+        - **dulcimer (hammered)** `s48779`
+          - *SN*: Not to be confused with Appalachian dulcimer. (YSO)
+        - **kantele** `s32376`
+          - **five-string kantele** `s36074`
+        - **zither** `s6437`
+          - **psalmodikon** `s34071` ↺
+      - **ukulele** `s81430`
+        - *DEF*: Small guitar originally from Portugal, but popularized in Hawaii. It has generally four strings. (Wikipedia)
+  - **keyboard instruments** `s8846`
+    - **celesta** `s48771`
+      - *DEF*: A metallophone and a keyboard instrument with metal sheets replacing strings. Patented in Paris 1886 (LCMPT)
+    - **harmonium** `s12335`
+    - **accordion** `s6059`
+      - **bandoneon** `s48951`
+        - *DEF*: A small square button-key accordion popular in South America. (LCMPT)
+      - **musette accordion** `s49056`
+    - **claviers** `s15145`
+      - **harpsichord** `s17221`
+        - *RT*: clavichord
+        - *RT*: virginal
+      - **clavichord** `s16740`
+        - *RT*: harpsichord
+        - *RT*: virginal
+      - **piano** `s34498`
+        - **grand piano** `s76442`
+          - *DEF*: In a grand piano, the frame and strings are horizontal, with the strings extending away from the keyboard. The action lies beneath the strings and uses gravity as its means of return to a state of rest. (Wikipedia)
+        - **fortepiano** `s8214`
+          - *DEF*: Early version of the piano created in Italy in the 18th century. (Wikipedia)
+      - **virginal** `s71480`
+        - *DEF*: A smaller type of harpsichord, usually with only one set of strings and jacks and invariably with only one keyboard. (LCMPT)
+        - *RT*: clavichord
+        - *RT*: harpsichord
+    - **electronic piano** `s86954`
+      - *DEF*: A piano that produces sounds through digital oscillators or through digital synthesis. (LCMPT)
+    - **electronic organ** `s4114`
+      - *RT*: organ (keyboard instruments)
+    - **organ (keyboard instruments)** `s32538`
+      - *RT*: electronic organ
+  - **percussion instruments** `s1190`
+    - **celesta** `s48771` ↺
+    - **gong** `s49018`
+      - *DEF*: percussion instrument of either definite or indefinite pitch in the form of a circular metal plaque. (LCMPT)
+    - **glockenspiel** `s93370`
+      - *DEF*: An instrument consisting of a set of tuned metal plates played with leather or plastic hammers. (ALLFO)
+      - *SN*: Similar instrument used in military and marching bands is often termed a bell lyra or bell lyre. (LCSH)
+    - **xylophone** `s18021`
+    - **cymbal** `s7129`
+    - **marimba** `s12557`
+      - *RT*: vibraphone
+    - **mridangam** `s87996`
+      - *DEF*: Any of several types of double-headed drum used to accompany devotional music and known by various names in different regions of India. (LCMPT)
+    - **drums** `s30792`
+      - **conga drums** `s48875`
+      - **Sami drums** `s31266`
+      - **timpani** `s8006`
+      - **tabla** `s84484`
+        - *DEF*: North Indian percussion instrument consists of two small drums of slightly different sizes and shapes. (Wikipedia)
+      - **taiko** `s97371`
+        - *DEF*: Taiko (太鼓) are a broad range of Japanese percussion instruments. (Wikipedia)
+        - *SN*: In Japanese, the term taiko refers to any kind of drum, but outside Japan, it is used specifically to refer to any of the various Japanese drums called wadaiko. (Wikipedia)
+      - **timbales** `s89556`
+        - *DEF*: Timbales criollos are Afro-Cuban drums, wider than they are tall, with a membrane on one end, open at the other, and played with two drumsticks; each instrument consists of a pair of drums, 'macho' and 'hembra', and is always referred to in the plural) (LCMPT)
+        - *SN*: In Spain and in classical music contexts across the Hispanophone world, the word timbales (sing. timbal) refers to timpani (kettledrums). (Wikipedia)
+    - **steel drum** `s48776`
+    - **tambourine** `s57883`
+      - *DEF*: A percussion instrument consisting of a frame, often of wood or plastic, with pairs of small metal jingles, called 'zills'
+    - **triangle (percussion instruments)** `s48836`
+    - **vibraphone** `s14916`
+      - *RT*: marimba
+  - **period instruments** `s8722`
+  - **wind instruments** `s6220`
+    - *RT*: http://www.yso.fi/onto/koko/p86829
+    - **didjeridu** `s49122`
+    - **flute instruments** `s14424`
+      - **flute** `s37023`
+        - *RT*: recorder (flute instruments)
+        - *RT*: panpipes
+        - **piccolo** `s1017`
+      - **bone flutes** `s87179`
+        - *DEF*: A flute made of animal bone, often with fingerholes. Often date to the European Upper Paleolithic (Wikidata)
+      - **recorder (flute instruments)** `s11435`
+        - *RT*: flute
+      - **ocarinas** `s49147`
+        - *DEF*: Vessel flute, usually made of ceramic with a hollow body, originally in the shape of a large elongated egg. (LCSH)
+        - **rooster whistles** `s38039`
+          - *DEF*: A closed vessel flute - ocarina made of clay with equal sized fingerholes. A European folk instrument shaped like a bird, which also serves as a decorative object.
+      - **panpipes** `s18176`
+        - *SN*: Known also as antara (Amerindian name for Peruvian panpipes), under nai (Romanian panpipes) and under pan‐pipes (Pandean Pipes, Syrinx) (LCMPT)
+        - *RT*: flute
+      - **whistles** `s41205`
+        - *DEF*: A short, usually high-pitched flute (edge aerophone), either without finger-holes or with no more than one. (LCMPT)
+      - **shakuhachi** `s78258`
+        - *DEF*: A Japanese end-blown notched bamboo flute. (LCMPT)
+      - **birch bark flute** `s93367` ↺
+    - **harmonica** `s1670`
+    - **natural horns** `s49109`
+      - *DEF*: An unspecified valveless horn.
+      - *SN*: For the orchestral valved or valveless French horn, use [horn]. (LCMPT)
+      - **prayer horn** `s40777`
+        - *DEF*: Straight wooden trumpet or a horn trumpet made of ox or cow horn. (Minna Hokka)
+        - *SN*: A horn used to call out people for prayer. (Wiktionary). Not the same as Jewish shofar or Tibetan prayer horn.
+        - *RT*: https://suomenkansallismuseo.fi/esine/rukoustorvi/
+        - *RT*: luikkus
+      - **bugle** `s49118`
+    - **melodica** `s49099`
+    - **ocarinas** `s49147` ↺
+      - **rooster whistles** `s38039` ↺
+    - **whistles** `s41205` ↺
+    - **woodwind instruments** `s9235`
+      - **flute instruments** `s14424` ↺
+        - **flute** `s37023` ↺
+          - **piccolo** `s1017` ↺
+        - **bone flutes** `s87179` ↺
+        - **recorder (flute instruments)** `s11435` ↺
+        - **ocarinas** `s49147` ↺
+          - **rooster whistles** `s38039` ↺
+        - **panpipes** `s18176` ↺
+        - **whistles** `s41205` ↺
+        - **shakuhachi** `s78258` ↺
+        - **birch bark flute** `s93367` ↺
+      - **reed instruments** `s48915`
+        - *DEF*: Musical instruments in which an airstream is directed against a lamella which is thereby set into periodic vibration and interrupts the stream intermittently. (LCMPT)
+        - *SN*: Divided in two groups: double reed instruments and single reed instrument
+        - **English horn** `s13366`
+          - *RT*: oboe
+        - **bassoon** `s12679`
+        - **clarinet** `s2779`
+          - **bass clarinet** `s97367`
+            - *DEF*: A bass member of the clarinet family that is associated with Western art music and is generally pitched in B♭, an octave below the soprano clarinet. (LCMPT)
+        - **launeddas** `s81432` ↺
+        - **oboe** `s5837`
+          - *RT*: English horn
+        - **saxophone** `s13197`
+        - **bagpipe** `s37017`
+    - **horns** `s40460`
+      - *DEF*: Family of curved or coiled lip-reed wind instruments (Wikidata)
+      - **luikkus** `s40948`
+        - *DEF*: Finnish small straight wooden trumpet without keyholes. (minnahokka.com)
+        - *RT*: birch trumpets
+        - *RT*: prayer horn
+      - **hunting horns** `s40330`
+        - *DEF*: Type of horn instrument used by hunters for signalling. (Wikidata)
+      - **shepherd's horns** `s41346`
+        - *RT*: birch trumpets
+      - **post horns** `s37379`
+        - *DEF*: A small brass instrument used in the past by postillions and guards on mail coaches to announce the arrivals and departures and to call attention en route. (LCMPT/Grove)
+      - **prayer horn** `s40777` ↺
+      - **birch trumpets** `s40092`
+        - *DEF*: Type of natural trumpet made of spruce covered with birch bark, known in Norway, Sweden, Finland, England, Denmark, Latvia, Lithuania, Belarus and Estonia. Even cruder and less durable versions were made of plain birch bark. (Wikipedia)
+        - *RT*: http://www.yso.fi/onto/yso/p38078
+        - *RT*: luikkus
+        - *RT*: shepherd's horns
+    - **organ (keyboard instruments)** `s32538` ↺
+    - **brass instruments** `s12011`
+      - **Alphorn** `s48748`
+      - **baritone (brass instruments)** `s89342`
+        - *DEF*: The baritone instrument of the saxhorn family, pitched in B♭. (LCMPT)
+        - *SN*: For the tenor of the tuba family see [euphonium]. (LCMPT)
+      - **flugelhorn** `s48788`
+        - *DEF*: alved brass instrument pitched in B with the same compass as the cornet. (LCMPT/Grove)
+        - *RT*: trumpet
+      - **cornet** `s48770`
+        - *DEF*: An wind instrument popular in the 16th and 17th centuries that consists of a conical wooden pipe with finger holes and a cup mouthpiece.
+        - *RT*: trumpet
+      - **French horn** `s16931`
+      - **trombone** `s5362`
+      - **bugle** `s49118` ↺
+      - **cornett** `s58841`
+        - *DEF*: An wind instrument popular in the 16th and 17th centuries that consists of a conical wooden pipe with finger holes and a cup mouthpiece. (LCMPT)
+      - **trumpet** `s17729`
+        - *RT*: cornet
+        - *RT*: flugelhorn
+      - **tuba** `s9672`
+  - **signal instruments** `s48869`
+    - *DEF*: A signal instrument is a musical instrument which is not only used for music as such, but also fit to give sound signals as a form of auditive communication. (Wikipedia)
+    - **bugle** `s49118` ↺
+  - **electronic musical instruments** `s4466`
+    - **live electronics** `s49034`
+      - *DEF*: (use of electronic equipment in concert to modify the sound of amplified instruments. (LCMPT)
+    - **drum machine** `s81076`
+      - *DEF*: Any of a broad range of electronic instruments that combine the functions of the synthesizer and the sequencer in a way specially adapted to the generation of polyphonic percussion patterns. (LCMPT)
+      - *RT*: synthesizer (electronic musical instruments)
+      - *RT*: sequencer (musical instruments)
+      - *RT*: https://w3id.org/fmpo/00865
+      - *RT*: http://urn.fi/urn:nbn:fi:au:seko:00865
+      - *RT*: http://id.loc.gov/authorities/performanceMediums/mp2013015221
+    - **sequencer (musical instruments)** `s49100`
+      - *DEF*: Electronic device that creates automated repeatable sequences of sound. (LCMPT)
+      - *RT*: synthesizer (electronic musical instruments)
+      - *RT*: drum machine
+    - **synthesizer (electronic musical instruments)** `s34625`
+      - *RT*: sequencer (musical instruments)
+      - *RT*: drum machine
+    - **electric guitar** `s887` ↺
+      - **electric bass** `s81446` ↺
+    - **electronic piano** `s86954` ↺
+    - **electronic organ** `s4114` ↺
+    - **samplers (music technology)** `s48885`
+      - *DEF*: An electronic musical instrument or software that records and plays back samples (portions of sound recordings). (Wikipedia)
+    - **theremins** `s93569`
+      - *DEF*: A monophonic electronic instrument developed by Lev Sergeyevich Termen and named after him; it was one of the earliest electronic instruments (LCMPT)
+  - **birch bark instruments** `s48881`
+    - **birch bark flute** `s93367` ↺
