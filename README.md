@@ -46,7 +46,7 @@ Read this documentation as web pages at [https://natlibfi.github.io/SEKO/](https
 - Finished updating the Masterdata table from the preliminary suso: ontology data. Several columns were added for suso: use. Labels in the AltLabel rows are being moved to a single cell in the same rows with prefLabels and other metadata and then the extra rows are deleted. Finally, there would be only one row per concept. 
 - Finished the creation of the founding SUSO-ontology based on the musical instrumens in the KOKO ontology:  suso: [version 0-0-2 in turtle](./schema/suso/0-0-2/suso-2026-12-03-113700.ttl), including a [hierarchy listing](./schema/suso/0-0-2/suso-hierarchy.md).
     - Note, that the turtle-file has the mappings to SEKO, KOKO, YSO, LCMPT, LCSH, MIMO, etc, and the annotation properties. The hierarchical list is available for prelimany browsing and error detection purposes. 
-- A comparison of properties for a "medium of performance" concept vs. "musical instrument" concept needs to be written. (same kind of comparison would be with LCMPT vs LCSH).
+- A comparison of properties for a "medium of performance" concept vs. "musical instrument" concept needs to be written. (same kind of comparison would be with LCMPT vs LCSH).  
 - Decisions rules for which concepts and groups are to be included in each of the ontologies will be documented later.
 
 ## Background
