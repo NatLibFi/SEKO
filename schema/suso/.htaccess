@@ -9,5 +9,20 @@
 # Jarmo Saarikko
 # GitHub username: jarmosaarikko
 
+AddType text/turtle .ttl
+AddType application/rdf+xml .rdf .owl
+AddType application/n-triples .nt
+AddType application/ld+json .jsonld
+
+RewriteCond %{HTTP_ACCEPT} text/turtle
+RewriteRule ^$ https://w3c.org/suso/suso.ttl [R=303,L]
+
+RewriteRule ^suso\.(ttl|jsonld|rdf|nt)$ https://w3c.org/suso/suso.$1 [R=303,L]
+
+RewriteCond %{HTTP_ACCEPT} text/turtle
+RewriteRule ^([0-9]+(\-[0-9]+)*)$ https://w3c.org/suso/$1/suso.ttl [R=303,L]
+
+
+
 RewriteEngine on
 RewriteRule ^(.*)$ https://natlibfi.github.io/SEKO/schema/suso/$1 [R=302,L]
