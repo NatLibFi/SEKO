@@ -2,6 +2,9 @@ The masterdata file has been in a google sheet hosted by the editor of the datas
 WHen the major editorial work has been done, the data will be converted to RDF
 
 ## Masterdata table structure 
+> [!NOTE]
+> Outdated information - the structure was changed in week 49/2026 and additional small changes are expected in preparation for table-to-turtle transformation use.  Several new columns have been added. 
+
 There are two types of rows 
 - Type 1: concept rows with all property values. Mandatory `A,D,E,F,M,AE`
 - Type 2: rows for altLabel and hiddenLabel values and language tags. Values in column `A,G,H` or `A,I,J` only
