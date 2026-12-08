@@ -5,7 +5,17 @@ Placeholder for the published schemas [/schema/fmpo/](../schema/fmpo/README.md)
  [/schema/suso/](../schema/suso/README.md)
 
 **2026-11-23 Update** Later, there will be two separate datamodels, one for fmpo: on other for suso:.  Templates will be posted here.  
+
 **2026-12-03 Update** FMPO : includes three main branches: Musical instruments, Ensembles and Voices which are used in musical works. SUSO : Includes musical instruments as physical objects and will have strictly **is-a** subclass relationships plus addtional groupings by other properties such as usage, material, temporal or spatial relationships.
+
+**2026-12-08 Update / Tasks**
+
+- What is the division of tasks for the two ontologies
+- Concept selection - should all FMPO instrument concepts be also SUSO cocepts?
+  - inclusion and exclusion rules for both
+  - which groups in either ontology?
+  - Which hierarchy to follow / Hornbostel-Sachs ? 
+- Property selection - create SHACL rules for which properties are needed for the ontologies.
 
 # FMPO 
 
