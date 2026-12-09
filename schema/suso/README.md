@@ -7,7 +7,10 @@ This ontology will be extending the following ontologies
 * "MAO/TAO - Ontology for Museum Domain and Applied Arts"
 * General Finnish Ontology (YSO) 
 
-A preliminary concept list based on the 143 musical instruments in the KOKO-ontology [suso.ttl](./0-0-2/suso.ttl). Features:
+A preliminary concept list based on the 143 musical instruments in the KOKO-ontology [suso.ttl](./0-0-2/suso.ttl). 
+See also a test of a [LODE view of the 0-0-2 draft](./0-0-2/index.html) (download and then open in your browser).
+
+Features:
 
 * Mappings to YSO, KOKO LCSH, Wikidata, SEKO.  
 * Related matches to KOKO and the Metadata thesaurus
