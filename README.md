@@ -50,6 +50,10 @@ Read this documentation as web pages at [https://natlibfi.github.io/SEKO/](https
 - A comparison of properties for a "medium of performance" concept vs. "musical instrument" concept needs to be written. (same kind of comparison would be with LCMPT vs LCSH).  
 - Decisions rules for which concepts and groups are to be included in each of the ontologies will be documented later.
 
+**Week 50**
+
+- Start working on SUSO v0-0-3. Change the minting of SUSO-IDs to be independent of KOKO IDs. ID format as "s" + 6-digits with leading zeros. Add a new topConcept for the non-hierarchical grouping concepts.  
+
 ## Background
 
 The project process is done in accordance with the Finnish expert group on music metadata (MUUSA) which maintains the Seko vocabulary.
