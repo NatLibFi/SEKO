@@ -8,7 +8,7 @@ This ontology will be extending the following ontologies
 * General Finnish Ontology (YSO) 
 
 A preliminary concept list based on the 143 musical instruments in the KOKO-ontology [suso.ttl](./0-0-2/suso.ttl). 
-See also a test of a [LODE view of the 0-0-2 draft](./0-0-2/index.html) (download and then open in your browser).
+See also a test of a [LODE view of the 0-0-2 draft](https://natlibfi.github.io/SEKO/schema/suso/0-0-2/index.html) (click the label to open the hierarcy). Please note that the SUSO-ID identifiers used are only temporary.
 
 Features:
 
