@@ -52,7 +52,8 @@ Read this documentation as web pages at [https://natlibfi.github.io/SEKO/](https
 
 **Week 50**
 
-- Start working on SUSO v0-0-3. Change the minting of SUSO-IDs to be independent of KOKO IDs. ID format as "s" + 6-digits with leading zeros. Add a new topConcept for the non-hierarchical grouping concepts.  
+- Start working on SUSO v0-0-3. Change the minting of SUSO-IDs to be independent of KOKO IDs. ID format as "s" + 6-digits with leading zeros. Add a new topConcept for the non-hierarchical grouping concepts.
+- Registered the suso: prefix at purl.org.   So [https://purl.org/suso/$1](https://purl.org/suso/$1)  works now. To browse a preliminary version of the first test draft, see [https://purl.org/suso/0-0-2/](https://purl.org/suso/0-0-2/) (Please note, the temporary ids will change later). 
 
 ## Background
 
