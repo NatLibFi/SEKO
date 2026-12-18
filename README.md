@@ -55,6 +55,18 @@ Read this documentation as web pages at [https://natlibfi.github.io/SEKO/](https
 - Start working on SUSO v0-0-3. Change the minting of SUSO-IDs to be independent of KOKO IDs. ID format as "s" + 6-digits with leading zeros. Add a new topConcept for the non-hierarchical grouping concepts.
 - Registered the suso: prefix at purl.org.   So [https://purl.org/suso/$1](https://purl.org/suso/$1)  works now. To browse a preliminary version of the first test draft, see [https://purl.org/suso/0-0-2/](https://purl.org/suso/0-0-2/) (Please note, the temporary ids will change later). 
 
+**Week 51**
+
+- With the help of AI created a program to searched finna.fi for MARC 382 fields. Traversed over 800.000 records and picked 1000 different instrument strings. Started cleaning and analyzing the data. Added some issues for new concepts. Also added to Masterdata table all the missing ensembles listed in the Metadata vocabulary under "ensemble" [mts:1100](http://urn.fi/URN:NBN:fi:au:mts:m1100). Added also to Wikidata.
+
+**Week 52**
+
+- Christmas break.
+
+**Week 53**
+
+- Planning addtional Finna searches for MARC 511 fields and Instrument item and photo descriptions.
+
 ## Background
 
 The project process is done in accordance with the Finnish expert group on music metadata (MUUSA) which maintains the Seko vocabulary.
