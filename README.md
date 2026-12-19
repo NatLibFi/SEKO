@@ -57,7 +57,7 @@ Read this documentation as web pages at [https://natlibfi.github.io/SEKO/](https
 
 **Week 51**
 
-- With the help of AI created a program to searched finna.fi for MARC 382 fields. Traversed over 800.000 records and picked 1000 different instrument strings. Started cleaning and analyzing the data. Added some issues for new concepts. Also added to Masterdata table all the missing ensembles listed in the Metadata vocabulary under "ensemble" [mts:1100](http://urn.fi/URN:NBN:fi:au:mts:m1100). Added also to Wikidata.
+- With the help of AI created a program to searched finna.fi for MARC 382 fields. Traversed over 800.000 records.Started cleaning and analyzing the data. So far identified about 400 different instruments with about 83.000 mentions. Most common was "piano" (14548) the next were "violin", "orchestra", "guitar", "cello", "organ", "chimes", "ensemble", "mixed choir", "voice ensemble", "choir", "bowed intrument".  So far about a dozen not yet in the vocabulary. Added a couple of issues for new concepts. Also added to Masterdata table all the missing ensembles listed in the Metadata vocabulary under "ensemble" [mts:1100](http://urn.fi/URN:NBN:fi:au:mts:m1100). Added also to Wikidata.
 
 **Week 52**
 
