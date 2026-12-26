@@ -64,7 +64,7 @@ Read this documentation as web pages at [https://natlibfi.github.io/SEKO/](https
 - Christmas break.
 
 **Week 53**
-
+- Analyzing finna.fi objects / musical instruments. Out of 580 different labels there are 228 different instruments. 110 instruments are new, not in Masterdata.
 - Planning addtional Finna searches for MARC 511 fields and Instrument item and photo descriptions.
 
 ## Background
