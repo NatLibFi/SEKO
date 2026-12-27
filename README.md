@@ -66,6 +66,7 @@ Read this documentation as web pages at [https://natlibfi.github.io/SEKO/](https
 **Week 53**
 - Analyzing finna.fi objects / musical instruments. Out of 580 different labels there are 228 different instruments. 110 instruments are new, not in Masterdata.
 - Planning addtional Finna searches for MARC 511 fields and Instrument item and photo descriptions.
+- Minted **670** new SUSO-identifiers which replace the earlier ones and updated Masterdata accordingly. Selected three groups for this batch:  1) the instruments that had a SUSO-id earlier (YSO-KOKO instruments); 2) instruments that were found as objects in finna.fi search and were already in FMPO; 3) additional instruments and groups for the hierarchy and other groupings. No ensembles nor voices. Added a csv-list which has mappings to FMPO and SEKO if the instrument was in those. [New SUSO-ids](./masterdata/fmpo+suso-masterdata-SUSO-ID-MINT.csv). The more rare instruments in FMPO remain waiting for further analysis. The instruments found in finto.fi that were not listed will be added to masterdata next.
 
 ## Background
 
