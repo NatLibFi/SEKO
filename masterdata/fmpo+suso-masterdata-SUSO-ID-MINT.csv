@@ -1,0 +1,671 @@
+SUSO-ID-v0-0-3,prefLabel-fi,SUSO-ID-v-0-0-2,fmpo-id,seko-id
+suso:s000001,soittimet,suso:s32104,fmpo:00953,seko:00953
+suso:s000002,soittimet käytön mukaan,#N/A,#N/A,#N/A
+suso:s000003,kansansoittimet,suso:s13512,#N/A,#N/A
+suso:s000004,paimensoittimet,#N/A,#N/A,#N/A
+suso:s000005,signaalisoittimet,suso:s48869,#N/A,#N/A
+suso:s000006,tuohisoittimet,suso:s48881,#N/A,#N/A
+suso:s000007,periodisoittimet,suso:s8722,#N/A,#N/A
+suso:s000008,sähkösoittimet,suso:s4466,fmpo:01021,seko:01021
+suso:s000009,kosketinsoittimet,suso:s8846,fmpo:00543,seko:00543
+suso:s000010,lyömäsoittimet,suso:s1190,fmpo:00627,seko:00627
+suso:s000011,automaattisoittimet,suso:s35576,fmpo:00063,seko:00063
+suso:s000012,puhallinsoittimet,suso:s6220,fmpo:00801,seko:00801
+suso:s000013,hankaussoittimet,suso:s8347,fmpo:x507,#N/A
+suso:s000014,kielisoittimet,suso:s32104,fmpo:00500,seko:00500
+suso:s000015,kantele,#N/A,fmpo:00470,seko:00470
+suso:s000016,kitara,suso:s13512,fmpo:00504,seko:00504
+suso:s000017,huilusoittimet,suso:s48869,#N/A,#N/A
+suso:s000018,laattasoittimet,#N/A,fmpo:01236,seko:01236
+suso:s000019,paimentorvet,suso:s48881,fmpo:x513,#N/A
+suso:s000020,jousisoittimet,suso:s8722,fmpo:00446,seko:00446
+suso:s000021,harmonikka,suso:s4466,fmpo:00395,seko:00395
+suso:s000022,harppusoittimet,suso:s8846,fmpo:x506,#N/A
+suso:s000023,näppäilysoittimet,suso:s1190,fmpo:00709,seko:00709
+suso:s000024,vaskipuhaltimet,suso:s35576,fmpo:01171,seko:01171
+suso:s000025,lyyrasoittimet,suso:s6220,#N/A,#N/A
+suso:s000026,klarinettisoitin,suso:s8347,fmpo:00513,seko:00512
+suso:s000027,klarinetti,suso:s78417,fmpo:00512,seko:00512
+suso:s000028,lehdykkäpuhallinsoittimet,suso:s32376,fmpo:00587,seko:00587
+suso:s000029,puupuhaltimet,suso:s30681,fmpo:00817,seko:00817
+suso:s000030,rummut,suso:s12011,fmpo:00864,seko:00864
+suso:s000031,sitrasoittimet,suso:s14424,fmpo:x509,#N/A
+suso:s000032,piano,#N/A,fmpo:00763,seko:00763
+suso:s000033,klaveerisoittimet,suso:s16043,#N/A,#N/A
+suso:s000034,sitra,suso:s6059,fmpo:00943,seko:00943
+suso:s000035,trumpettisoittimet,suso:s4389,fmpo:01118,seko:01118
+suso:s000036,bassokitara,suso:s17095,fmpo:00119,seko:00119
+suso:s000037,sähkökitara,suso:s12011,fmpo:01019,seko:01019
+suso:s000038,akustinen kitara,suso:s16786,fmpo:00027,seko:00027
+suso:s000039,luonnontorvet,#N/A,fmpo:00617,seko:00617
+suso:s000040,okariina,suso:s2779,fmpo:00719,seko:00719
+suso:s000041,kellopeli,suso:s93370,fmpo:00487,seko:00487
+suso:s000042,steel-kitara,suso:s81126 ,fmpo:00985,seko:00985
+suso:s000043,huilu,suso:s37023 ,fmpo:00417,seko:00417
+suso:s000044,5-kielinen kantele,suso:s36074,fmpo:00005,seko:00005
+suso:s000045,kampiliira,suso:s48858,fmpo:00462,seko:00462
+suso:s000046,alppitorvi,suso:s48748,seko:00032,fmpo:00032
+suso:s000047,alttoviulu,suso:s9575,seko:00043,fmpo:00043
+suso:s000048,avainviulu,suso:s86514,fmpo:00065,seko:00065
+suso:s000049,bandoneon,suso:s48951,fmpo:00089,seko:00089
+suso:s000050,banjo,suso:s4475,fmpo:00096,seko:00096
+suso:s000051,baritonitorvi,suso:s89342,fmpo:00105,seko:00105
+suso:s000052,bassoklarinetti,suso:s97367,fmpo:00120,seko:00120
+suso:s000053,buzuki,suso:s48964,fmpo:00174,seko:00174
+suso:s000054,celesta,suso:s48771,fmpo:00191,seko:00191
+suso:s000055,congarumpu,suso:s48875,fmpo:00239,seko:00239
+suso:s000056,crwth,suso:s84511,fmpo:00248,seko:00248
+suso:s000057,didgerido,suso:s49122,fmpo:00275,seko:00275
+suso:s000058,domra,suso:s86494,fmpo:00288,seko:00288
+suso:s000059,dulcimer,suso:s48779,fmpo:00303,seko:00303
+suso:s000060,flyygeli,suso:s76442,fmpo:00340,seko:00340
+suso:s000061,flyygelitorvi,suso:s48788,fmpo:00341,seko:00341
+suso:s000062,fortepiano,suso:s8214,fmpo:00344,seko:00344
+suso:s000063,gongi,suso:s49018,fmpo:00376,seko:00376
+suso:s000064,harmoni,suso:s12335,fmpo:00394,seko:00394
+suso:s000065,harppu,suso:s10470,fmpo:00398,seko:00398
+suso:s000066,havaijinkitara,suso:s49162,fmpo:00400,seko:00400
+suso:s000067,huuliharppu,suso:s1670,fmpo:00423,seko:00423
+suso:s000068,jouhikko,suso:s10771,fmpo:00443,seko:00443
+suso:s000069,kornetti,suso:s48770,fmpo:00540,seko:00540
+suso:s000070,ksylofoni,suso:s18021,fmpo:00552,seko:00552
+suso:s000071,launeddas,suso:s81432,fmpo:00584,seko:00584
+suso:s000072,lautanen,suso:s7129,fmpo:00585,seko:00585
+suso:s000073,luikku,suso:s40948,fmpo:00614,seko:00614
+suso:s000074,luuttu,suso:s11455,fmpo:00622,seko:00622
+suso:s000075,lyyra,suso:s6098,fmpo:00625,seko:00625
+suso:s000076,mandoliini,suso:s7844,fmpo:00637,seko:00637
+suso:s000077,marimba,suso:s12557,fmpo:00647,seko:00647
+suso:s000078,mbira,suso:s48806,fmpo:00658,seko:00658
+suso:s000079,melodika,suso:s49099,fmpo:00662,seko:00662
+suso:s000080,mridangam,suso:s87996,fmpo:00682,seko:00682
+suso:s000081,munniharppu,suso:s38333,fmpo:00685,seko:00685
+suso:s000082,musetteharmonikka,suso:s49056,fmpo:00687,seko:00687
+suso:s000083,nokkahuilu,suso:s11435,fmpo:00704,seko:00704
+suso:s000084,oboe,suso:s5837,fmpo:00712,seko:00712
+suso:s000085,panhuilu,suso:s18176,fmpo:00749,seko:00749
+suso:s000086,pasuuna,suso:s5362,fmpo:00752,seko:00752
+suso:s000087,patarumpu,suso:s8006,fmpo:00753,seko:00753
+suso:s000088,pedal steel -kitara,suso:s96567,fmpo:00757,seko:00757
+suso:s000089,pianola,suso:s49096,fmpo:00765,seko:00765
+suso:s000090,piccolo,suso:s1017,fmpo:00767,seko:00767
+suso:s000091,pilli,suso:s41205,fmpo:00776,seko:00776
+suso:s000092,posetiivi,suso:s39815,fmpo:00795,seko:00795
+suso:s000093,postitorvi,suso:s37379,fmpo:00797,seko:00797
+suso:s000094,rumpukone,suso:s81076,fmpo:00865,seko:00865
+suso:s000095,sampleri,suso:s48885,fmpo:00881,seko:00881
+suso:s000096,sekvensseri,suso:s49100,fmpo:00910,seko:00910
+suso:s000097,sello,suso:s5557,fmpo:00912,seko:00912
+suso:s000098,shakuhachi,suso:s78258,fmpo:00920,seko:00920
+suso:s000099,signaalitorvi,suso:s49118,fmpo:00930,seko:00930
+suso:s000100,sinkki,suso:s58841,fmpo:00937,seko:00937
+suso:s000101,sitar,suso:s49124,fmpo:00942,seko:00942
+suso:s000102,soittorasia,suso:s75903,fmpo:00956,seko:00956
+suso:s000103,steel pan,suso:s48776,fmpo:00984,seko:00984
+suso:s000104,syntetisaattori,suso:s34625,fmpo:01016,seko:01016
+suso:s000105,sähköbasso,suso:s81446,fmpo:01017,seko:01017
+suso:s000106,sähköpiano,suso:s86954,fmpo:01020,seko:01020
+suso:s000107,sähköurut,suso:s4114,fmpo:01022,seko:01022
+suso:s000108,säkkipilli,suso:s37017,fmpo:01024,seko:01024
+suso:s000109,tabla,suso:s84484,fmpo:01032,seko:01032
+suso:s000110,taiko,suso:s97371,fmpo:01036,seko:01036
+suso:s000111,tamburiini,suso:s57883,fmpo:01050,seko:01050
+suso:s000112,taskuviulu,suso:s92237,fmpo:01068,seko:01068
+suso:s000113,theremin,suso:s93569,fmpo:01088,seko:01088
+suso:s000114,timbales,suso:s89556,fmpo:01094,seko:01094
+suso:s000115,triangeli,suso:s48836,fmpo:01111,seko:01111
+suso:s000116,tuohihuilu,suso:s93367,fmpo:01141,seko:01141
+suso:s000117,tuohitorvi,suso:s40092,fmpo:01143,seko:01143
+suso:s000118,tuuba,suso:s9672,fmpo:01147,seko:01147
+suso:s000119,ukulele,suso:s81430,fmpo:01158,seko:01158
+suso:s000120,urut,suso:s32538,fmpo:01167,seko:01167
+suso:s000121,viola d'amore,suso:s48829,fmpo:01183,seko:01183
+suso:s000122,viola da gamba,suso:s10847,fmpo:01185,seko:01185
+suso:s000123,violone,suso:s48891,fmpo:01188,seko:01188
+suso:s000124,virginaali,suso:s71480,fmpo:01190,seko:01190
+suso:s000125,virsikantele,suso:s34071,fmpo:01191,seko:01191
+suso:s000126,viulu,suso:s35958,fmpo:01193,seko:01193
+suso:s000127,eloelektroniikka,suso:s49034,fmpo:130806,seko:130806
+suso:s000128,akustinen bassokitara,suso:s81440,fmpo:87256,seko:87256
+suso:s000129,luuhuilu,suso:s87179,fmpo:x504,#N/A
+suso:s000130,rukoustorvi,suso:s40777,fmpo:x505,#N/A
+suso:s000131,noitarumpu,suso:s31266,fmpo:x510,#N/A
+suso:s000132,kukkopilli,suso:s38039,fmpo:x511,#N/A
+suso:s000133,metsästystorvi,suso:s40330,fmpo:x512,#N/A
+suso:s000134,yksinkertaiset kordofonit,#N/A,#N/A,#N/A
+suso:s000135,sireeni (soitin),#N/A,fmpo:00939,seko:00939
+suso:s000136,liru,#N/A,fmpo:00604,seko:00604
+suso:s000137,mänkeri,#N/A,fmpo:00690,seko:00690
+suso:s000138,brelo,#N/A,fmpo:00154,seko:00154
+suso:s000139,truba,#N/A,fmpo:01116,seko:01116
+suso:s000140,hammondurut,#N/A,#N/A,#N/A
+suso:s000141,10-kielinen kantele,#N/A,fmpo:00010,seko:00010
+suso:s000142,alasin,#N/A,fmpo:00028,seko:00028
+suso:s000143,alttonokkahuilu,#N/A,fmpo:00038,seko:00038
+suso:s000144,balalaikka,#N/A,fmpo:00078,seko:00078
+suso:s000145,bambuhuilu,#N/A,fmpo:00082,seko:00082
+suso:s000146,bandura,#N/A,fmpo:00091,seko:00091
+suso:s000147,bassonokkahuilu,#N/A,fmpo:00121,seko:00121
+suso:s000148,bassorumpu,#N/A,fmpo:00124,seko:00124
+suso:s000149,bendir,#N/A,fmpo:00132,seko:00132
+suso:s000150,berimbau,#N/A,fmpo:00133,seko:00133
+suso:s000151,birbyne,#N/A,fmpo:00138,seko:00138
+suso:s000152,puublokki,#N/A,fmpo:00140,seko:00140
+suso:s000153,bongorummut,#N/A,fmpo:00148,seko:00148
+suso:s000154,bucium,#N/A,876§,seko:00161
+suso:s000155,cabasa,#N/A,fmpo:00177,seko:00177
+suso:s000156,cajón,#N/A,fmpo:00181,seko:00181
+suso:s000157,calliope,#N/A,fmpo:00182,seko:00182
+suso:s000158,cembal d'amour,#N/A,fmpo:00193,seko:00193
+suso:s000159,charango,#N/A,fmpo:00203,seko:00203
+suso:s000160,chekeré,#N/A,fmpo:00205,seko:00205
+suso:s000161,chin,#N/A,fmpo:00211,seko:00211
+suso:s000162,citera,#N/A,fmpo:00229,seko:00229
+suso:s000163,cobză,#N/A,fmpo:00235,seko:00235
+suso:s000164,csakan,#N/A,fmpo:00249,seko:00249
+suso:s000165,darabuka,#N/A,fmpo:00263,seko:00263
+suso:s000166,djembe,#N/A,fmpo:00281,seko:00281
+suso:s000167,dung-chen,#N/A,fmpo:00309,seko:00309
+suso:s000168,erhu,#N/A,fmpo:00324,seko:00324
+suso:s000169,eufonium,#N/A,fmpo:00328,seko:00328
+suso:s000170,flageoletti,#N/A,fmpo:00334,seko:00334
+suso:s000171,ghaṭam,#N/A,fmpo:00368,seko:00368
+suso:s000172,ilimba,#N/A,fmpo:00375,seko:00375
+suso:s000173,guinbri,#N/A,fmpo:00385,seko:00385
+suso:s000174,guiro,#N/A,fmpo:00387,seko:00387
+suso:s000175,gusle,#N/A,fmpo:00389,seko:00389
+suso:s000176,hautatorvi,#N/A,fmpo:00399,seko:00399
+suso:s000177,helikon,#N/A,fmpo:00403,seko:00403
+suso:s000178,helistin,#N/A,fmpo:00404,seko:00404
+suso:s000179,hsiao,#N/A,fmpo:00412,seko:00412
+suso:s000180,inanga,#N/A,fmpo:00429,seko:00429
+suso:s000181,indingidi,#N/A,fmpo:00430,seko:00430
+suso:s000182,kalimba,#N/A,fmpo:00457,seko:00457
+suso:s000183,kalvosoitin,#N/A,fmpo:00458,seko:00458
+suso:s000184,kamanja,#N/A,fmpo:00460,seko:00460
+suso:s000185,kannel,#N/A,fmpo:00469,seko:00469
+suso:s000186,karnā,#N/A,fmpo:00475,seko:00475
+suso:s000187,kastanjetit,#N/A,fmpo:00478,seko:00478
+suso:s000188,kazoo,#N/A,fmpo:00482,seko:00482
+suso:s000189,kehärumpu,#N/A,fmpo:00484,seko:00484
+suso:s000190,kello,#N/A,fmpo:00485,seko:00485
+suso:s000191,khāēn,#N/A,fmpo:00495,seko:00495
+suso:s000192,kissar,#N/A,fmpo:00503,seko:00503
+suso:s000193,klavikordi,#N/A,fmpo:00514,seko:00514
+suso:s000194,konserttikantele,#N/A,fmpo:00525,seko:00525
+suso:s000195,kora,#N/A,fmpo:00538,seko:00538
+suso:s000196,kotilotorvi,#N/A,fmpo:00544,seko:00544
+suso:s000197,koto,#N/A,fmpo:00545,seko:00545
+suso:s000198,kulkunen,#N/A,fmpo:00557,seko:00557
+suso:s000199,käsikello,#N/A,fmpo:00569,seko:00569
+suso:s000200,käyrätorvi,#N/A,fmpo:00572,seko:00572
+suso:s000201,langleik,#N/A,fmpo:00577,seko:00577
+suso:s000202,lehmänkello,#N/A,fmpo:00588,seko:00588
+suso:s000203,lelusoitin,#N/A,fmpo:00590,seko:00590
+suso:s000204,lemmenklarinetti,#N/A,fmpo:00592,seko:00592
+suso:s000205,lulletti,#N/A,fmpo:00615,seko:00615
+suso:s000206,luo,#N/A,fmpo:00616,seko:00616
+suso:s000207,lyyrakitara,#N/A,fmpo:00626,seko:00626
+suso:s000208,läveri,#N/A,fmpo:00630,seko:00630
+suso:s000209,lävikkö,#N/A,fmpo:00631,seko:00631
+suso:s000210,mandola,#N/A,fmpo:00636,seko:00636
+suso:s000211,marakassi,#N/A,fmpo:00645,seko:00645
+suso:s000212,masinko,#N/A,fmpo:00652,seko:00652
+suso:s000213,nagārā,#N/A,fmpo:00693,seko:00693
+suso:s000214,nai,#N/A,fmpo:00694,seko:00694
+suso:s000215,nenähuilu,#N/A,fmpo:00698,seko:00698
+suso:s000216,ngoma,#N/A,fmpo:00700,seko:00700
+suso:s000217,pajupilli,#N/A,fmpo:00739,seko:00739
+suso:s000218,pandeiro,#N/A,fmpo:00743,seko:00743
+suso:s000219,pardessus de viole,#N/A,fmpo:00750,seko:00750
+suso:s000220,pedaaliharppu,#N/A,fmpo:00756,seko:00756
+suso:s000221,pianoharmonikka,#N/A,fmpo:00764,seko:00764
+suso:s000222,piikkiviulu,#N/A,fmpo:00770,seko:00770
+suso:s000223,piisku,#N/A,fmpo:00771,seko:00771
+suso:s000224,pikkurumpu,#N/A,fmpo:00775,seko:00775
+suso:s000225,pipa,#N/A,fmpo:00779,seko:00779
+suso:s000226,pipe,#N/A,fmpo:00780,seko:00780
+suso:s000227,polvitorvi,#N/A,fmpo:00790,seko:00790
+suso:s000228,portatiiviurut,#N/A,fmpo:00792,seko:00792
+suso:s000229,positiiviurut,#N/A,fmpo:00796,seko:00796
+suso:s000230,pukinsarvi,#N/A,fmpo:00806,seko:00806
+suso:s000231,pūngī,#N/A,fmpo:00809,seko:00809
+suso:s000232,penaali,#N/A,fmpo:00813,seko:00813
+suso:s000233,petäjähuilu,#N/A,fmpo:00814,seko:00814
+suso:s000234,puukello,#N/A,fmpo:00816,seko:00816
+suso:s000235,puutrumpetti,#N/A,fmpo:00819,seko:00819
+suso:s000236,pyypilli,#N/A,fmpo:00825,seko:00825
+suso:s000237,dozaleh,#N/A,fmpo:00827,seko:00827
+suso:s000238,qraqeb,#N/A,fmpo:00828,seko:00828
+suso:s000239,raappa,#N/A,fmpo:00832,seko:00832
+suso:s000240,rabab,#N/A,fmpo:00833,seko:00833
+suso:s000241,rakorumpu,#N/A,fmpo:00837,seko:00837
+suso:s000242,rapapalli,#N/A,fmpo:00842,seko:00842
+suso:s000243,rāvanhattā,#N/A,fmpo:00843,seko:00843
+suso:s000244,rebec,#N/A,fmpo:00845,seko:00845
+suso:s000245,reco-reco,#N/A,fmpo:00846,seko:00846
+suso:s000246,rgya-gling,#N/A,fmpo:00853,seko:00853
+suso:s000247,rkang-gling,#N/A,fmpo:00856,seko:00856
+suso:s000248,rožok,#N/A,fmpo:00861,seko:00861
+suso:s000249,rudravina,#N/A,fmpo:00862,seko:00862
+suso:s000250,rumpusetti,#N/A,fmpo:00863,seko:00863
+suso:s000251,ruotsalainen luuttu,#N/A,fmpo:00866,seko:00866
+suso:s000252,rytmikapulat,#N/A,fmpo:00868,seko:00868
+suso:s000253,rytmimuna,#N/A,fmpo:00869,seko:00869
+suso:s000254,räikkä,#N/A,fmpo:00871,seko:00871
+suso:s000255,sabar,#N/A,fmpo:00874,seko:00874
+suso:s000256,śahnāī,#N/A,fmpo:00878,seko:00878
+suso:s000257,san hsien,#N/A,fmpo:00882,seko:00882
+suso:s000258,śankh,#N/A,fmpo:00885,seko:00885
+suso:s000259,sanza,#N/A,fmpo:00887,seko:00887
+suso:s000260,sārangī,#N/A,fmpo:00889,seko:00889
+suso:s000261,šargija,#N/A,fmpo:00893,seko:00893
+suso:s000262,sārindā,#N/A,fmpo:00894,seko:00894
+suso:s000263,sarvi (puhallinsoitin),#N/A,fmpo:00899,seko:00899
+suso:s000264,saz,#N/A,fmpo:00905,seko:00905
+suso:s000265,sēmantron,#N/A,fmpo:00913,seko:00913
+suso:s000266,sgra-snyan,#N/A,fmpo:00918,seko:00918
+suso:s000267,sheng,#N/A,fmpo:00922,seko:00922
+suso:s000268,sihu,#N/A,fmpo:00931,seko:00931
+suso:s000269,skalmeija,#N/A,fmpo:00945,seko:00945
+suso:s000270,sointusitra,#N/A,fmpo:00952,seko:00952
+suso:s000271,soittokaari,#N/A,fmpo:00955,seko:00955
+suso:s000272,sokusarv,#N/A,fmpo:00958,seko:00958
+suso:s000273,sona,#N/A,fmpo:00959,seko:00959
+suso:s000274,sopraanonokkahuilu,#N/A,fmpo:00965,seko:00965
+suso:s000275,sopraniinonokkahuilu,#N/A,fmpo:00970,seko:00970
+suso:s000276,sormipiano,#N/A,fmpo:00974,seko:00974
+suso:s000277,soropilli,#N/A,fmpo:00975,seko:00975
+suso:s000278,stroh-viulu,#N/A,fmpo:00989,seko:00989
+suso:s000279,suhistuspuu,#N/A,fmpo:00991,seko:00991
+suso:s000280,suurkantele,#N/A,fmpo:01003,seko:01003
+suso:s000281,tar,#N/A,fmpo:01027,seko:01027
+suso:s000282,taffelipiano,#N/A,fmpo:01035,seko:01035
+suso:s000283,talharpa,#N/A,fmpo:01039,seko:01039
+suso:s000284,talking drum,#N/A,fmpo:01040,seko:01040
+suso:s000285,tama,#N/A,fmpo:01041,seko:01041
+suso:s000286,tambūra,#N/A,fmpo:01048,seko:01048
+suso:s000287,tangenttipiano,#N/A,fmpo:01055,seko:01055
+suso:s000288,tānpūrā,#N/A,fmpo:01058,seko:01058
+suso:s000289,temppeliblokki,#N/A,fmpo:01074,seko:01074
+suso:s000290,tenorinokkahuilu,#N/A,fmpo:01080,seko:01080
+suso:s000291,tietokone,#N/A,fmpo:01091,seko:01091
+suso:s000292,tiimalasirumpu,#N/A,fmpo:01092,seko:01092
+suso:s000293,tiple,#N/A,fmpo:01098,seko:01098
+suso:s000294,toropilli,#N/A,fmpo:01107,seko:01107
+suso:s000295,tronopilli,#N/A,fmpo:01115,seko:01115
+suso:s000296,trumpetti,#N/A,fmpo:01117,seko:01117
+suso:s000297,tunbūr,#N/A,fmpo:01139,seko:01139
+suso:s000298,tuohi,#N/A,fmpo:01140,seko:01140
+suso:s000299,tuohipilli,#N/A,fmpo:01142,seko:01142
+suso:s000300,turu,#N/A,fmpo:01145,seko:01145
+suso:s000301,tuulikannel,#N/A,fmpo:01148,seko:01148
+suso:s000302,ukulelebanjo,#N/A,fmpo:01159,seko:01159
+suso:s000303,umpihuilu,#N/A,fmpo:01161,seko:01161
+suso:s000304,valimba,#N/A,fmpo:01169,seko:01169
+suso:s000305,venttiilipasuuna,#N/A,fmpo:01172,seko:01172
+suso:s000306,vibraslap,#N/A,fmpo:01177,seko:01177
+suso:s000307,vihellyspilli,#N/A,fmpo:01179,seko:01179
+suso:s000308,wagnertuuba,#N/A,fmpo:01196,seko:01196
+suso:s000309,wagon,#N/A,fmpo:01197,seko:01197
+suso:s000310,yehu,#N/A,fmpo:01207,seko:01207
+suso:s000311,yueqin,#N/A,fmpo:01211,seko:01211
+suso:s000312,zeze,#N/A,fmpo:01218,seko:01218
+suso:s000313,bell tree,#N/A,fmpo:01239,seko:01239
+suso:s000314,sopraanoukulele,#N/A,fmpo:131604,seko:131604
+suso:s000315,tenoriukulele,#N/A,fmpo:131605,seko:131605
+suso:s000316,ruukku (puhallinsoitin),#N/A,fmpo:87475,seko:87475
+suso:s000317,bockhorn,#N/A,fmpo:x500,#N/A
+suso:s000318,talonpoikaiskantele,#N/A,fmpo:x502,#N/A
+suso:s000319,leppätorvi,#N/A,fmpo:00595,seko:00595
+suso:s000320,leropilli,#N/A,fmpo:00596,seko:00596
+suso:s000321,lira,#N/A,fmpo:00599,seko:00599
+suso:s000322,1-rivinen harmonikka,#N/A,fmpo:00001,seko:00001
+suso:s000323,2-rivinen harmonikka,#N/A,fmpo:00002,seko:00002
+suso:s000324,9-kielinen kantele,#N/A,fmpo:00009,seko:00009
+suso:s000325,10-kielinen kitara,#N/A,fmpo:00011,seko:00011
+suso:s000326,12-kielinen kitara,#N/A,fmpo:00012,seko:00012
+suso:s000327,alttohuilu,#N/A,fmpo:00036,seko:00036
+suso:s000328,alttosaksofoni,#N/A,fmpo:00040,seko:00040
+suso:s000329,angélique,#N/A,fmpo:00047,seko:00047
+suso:s000330,arkkiluuttu,#N/A,fmpo:00055,seko:00055
+suso:s000331,arpeggione,#N/A,fmpo:00057,seko:00057
+suso:s000332,aulos,#N/A,fmpo:00061,seko:00061
+suso:s000333,automaattipiano,#N/A,fmpo:00062,seko:00062
+suso:s000334,automaattiurut,#N/A,fmpo:00064,seko:00064
+suso:s000335,bağlama,#N/A,fmpo:00070,seko:00070
+suso:s000336,baglamas,#N/A,fmpo:00071,seko:00071
+suso:s000337,bajan,#N/A,fmpo:00073,seko:00073
+suso:s000338,balafoni,#N/A,fmpo:00077,seko:00077
+suso:s000339,bandola,#N/A,fmpo:00087,seko:00087
+suso:s000340,bandora,#N/A,fmpo:00090,seko:00090
+suso:s000341,bānsurī,#N/A,fmpo:00099,seko:00099
+suso:s000342,baritonikitara,#N/A,fmpo:00103,seko:00103
+suso:s000343,baritonisaksofoni,#N/A,fmpo:00104,seko:00104
+suso:s000344,barokkikitara,#N/A,fmpo:00106,seko:00106
+suso:s000345,barytoni,#N/A,fmpo:00107,seko:00107
+suso:s000346,basettitorvi,#N/A,fmpo:00111,seko:00111
+suso:s000347,basse de violon,#N/A,fmpo:00113,seko:00113
+suso:s000348,bassogamba,#N/A,fmpo:00117,seko:00117
+suso:s000349,bassohuilu,#N/A,fmpo:00118,seko:00118
+suso:s000350,bassopasuuna,#N/A,fmpo:00122,seko:00122
+suso:s000351,bassosaksofoni,#N/A,fmpo:00125,seko:00125
+suso:s000352,beganna,#N/A,fmpo:00131,seko:00131
+suso:s000353,biwa,#N/A,fmpo:00139,seko:00139
+suso:s000354,bodhrán,#N/A,fmpo:00144,seko:00144
+suso:s000355,bulbultarang,#N/A,fmpo:00169,seko:00169
+suso:s000356,carillon,#N/A,fmpo:00185,seko:00185
+suso:s000357,cembalo,#N/A,fmpo:00194,seko:00194
+suso:s000358,chalumeau,#N/A,fmpo:00198,seko:00198
+suso:s000359,changgo,#N/A,fmpo:00201,seko:00201
+suso:s000360,cheng,#N/A,fmpo:00206,seko:00206
+suso:s000361,ching (gongi),#N/A,fmpo:00213,seko:00213
+suso:s000362,çifteli,#N/A,fmpo:00225,seko:00225
+suso:s000363,cimbalom,#N/A,fmpo:00226,seko:00226
+suso:s000364,concertina,#N/A,fmpo:00237,seko:00237
+suso:s000365,conga,#N/A,fmpo:00238,seko:00238
+suso:s000366,continuo,#N/A,fmpo:00240,seko:00240
+suso:s000367,cuatro,#N/A,fmpo:00250,seko:00250
+suso:s000368,cümbüş,#N/A,fmpo:00256,seko:00256
+suso:s000369,dabo,#N/A,fmpo:00257,seko:00257
+suso:s000370,đàn bầu,#N/A,fmpo:00262,seko:00262
+suso:s000371,décacorde (luuttukitara),#N/A,fmpo:00270,seko:00270
+suso:s000372,resonaattorikitara,#N/A,fmpo:00282,seko:00282
+suso:s000373,dombra,#N/A,fmpo:00287,seko:00287
+suso:s000374,duduki,#N/A,fmpo:00299,seko:00299
+suso:s000375,dulzian,#N/A,fmpo:00306,seko:00306
+suso:s000376,düdük,#N/A,fmpo:00313,seko:00313
+suso:s000377,englannintorvi,#N/A,fmpo:00322,seko:00322
+suso:s000378,fagotti,#N/A,fmpo:00330,seko:00330
+suso:s000379,fiideli,#N/A,fmpo:00333,seko:00333
+suso:s000380,orkestrioni,#N/A,fmpo:00730,seko:00730
+suso:s000381,gusli,#N/A,fmpo:00390,seko:00390
+suso:s000382,hardangerviulu,#N/A,fmpo:00393,seko:00393
+suso:s000383,harppukitara,#N/A,fmpo:00396,seko:00396
+suso:s000384,hiekkaputki,#N/A,fmpo:00407,seko:00407
+suso:s000385,hiljainen sinkki,#N/A,fmpo:00409,seko:00409
+suso:s000386,irlantilainen buzuki,#N/A,fmpo:00431,seko:00431
+suso:s000387,itäkarjalainen kantele,#N/A,fmpo:00432,seko:00432
+suso:s000388,kajagum,#N/A,fmpo:00452,seko:00452
+suso:s000389,kandel,#N/A,fmpo:00463,seko:00463
+suso:s000390,kāndla,#N/A,fmpo:00464,seko:00464
+suso:s000391,kanklės,#N/A,fmpo:00467,seko:00467
+suso:s000392,kanun,#N/A,fmpo:00471,seko:00471
+suso:s000393,kapulat,#N/A,fmpo:00473,seko:00473
+suso:s000394,karutsapilli,#N/A,fmpo:00476,seko:00476
+suso:s000395,kaval,#N/A,fmpo:00480,seko:00480
+suso:s000396,kehorytmiikka,#N/A,fmpo:00483,seko:00483
+suso:s000397,kelttiläinen harppu,#N/A,fmpo:00490,seko:00490
+suso:s000398,kithara,#N/A,fmpo:00507,seko:00507
+suso:s000399,kitkarumpu,#N/A,fmpo:00508,seko:00508
+suso:s000400,kkwaenggwari,#N/A,fmpo:00510,seko:00510
+suso:s000401,kontra-alttoklarinetti,#N/A,fmpo:00526,seko:00526
+suso:s000402,kontrabasso,#N/A,fmpo:00527,seko:00527
+suso:s000403,kontrabassoklarinetti,#N/A,fmpo:00529,seko:00529
+suso:s000404,kontrabassonokkahuilu,#N/A,fmpo:00530,seko:00530
+suso:s000405,kontrafagotti,#N/A,fmpo:00535,seko:00535
+suso:s000406,kontramänkeri,#N/A,fmpo:00536,seko:00536
+suso:s000407,kortholt,#N/A,fmpo:00541,seko:00541
+suso:s000408,kosketinsoitinsyntetisaattori,#N/A,fmpo:00542,seko:00542
+suso:s000409,krar,#N/A,fmpo:00548,seko:00548
+suso:s000410,krumhorn,#N/A,fmpo:00550,seko:00550
+suso:s000411,kudüm,#N/A,fmpo:00555,seko:00555
+suso:s000412,kuõkle,#N/A,fmpo:00559,seko:00559
+suso:s000413,perhonjokilaaksonkantele,#N/A,fmpo:00760,seko:00760
+suso:s000414,kärjennoukka,#N/A,fmpo:00568,seko:00568
+suso:s000415,langspil,#N/A,fmpo:00578,seko:00578
+suso:s000416,lasiharmonikka,#N/A,fmpo:00581,seko:00581
+suso:s000417,lepenelauta,#N/A,fmpo:00593,seko:00593
+suso:s000418,leppäpilli,#N/A,fmpo:00594,seko:00594
+suso:s000419,liukuhuilu,#N/A,fmpo:00608,seko:00608
+suso:s000420,lõõtspill,#N/A,fmpo:00610,seko:00610
+suso:s000421,lovihuilu,#N/A,fmpo:00611,seko:00611
+suso:s000422,ložki,#N/A,fmpo:00612,seko:00612
+suso:s000423,luonnontrumpetti,#N/A,fmpo:00618,seko:00618
+suso:s000424,lusikat,#N/A,fmpo:00619,seko:00619
+suso:s000425,luuri,#N/A,fmpo:00620,seko:00620
+suso:s000426,luuttucembalo,#N/A,fmpo:00623,seko:00623
+suso:s000427,lyra viol,#N/A,fmpo:00624,seko:00624
+suso:s000428,läppätorvi,#N/A,fmpo:00629,seko:00629
+suso:s000429,lötkö (pilli),#N/A,fmpo:00632,seko:00632
+suso:s000430,mandora,#N/A,fmpo:00639,seko:00639
+suso:s000431,mariantrumpetti,#N/A,fmpo:00646,seko:00646
+suso:s000432,mellotroni,#N/A,fmpo:00660,seko:00660
+suso:s000433,mey,#N/A,fmpo:00664,seko:00664
+suso:s000434,mirlitoni,#N/A,fmpo:00671,seko:00671
+suso:s000435,moniviestin,#N/A,fmpo:00678,seko:00678
+suso:s000436,monokordi,#N/A,fmpo:00679,seko:00679
+suso:s000437,morin huur,#N/A,fmpo:00680,seko:00680
+suso:s000438,musette (säkkipilli),#N/A,fmpo:00688,seko:00688
+suso:s000439,myrskykone,#N/A,fmpo:00689,seko:00689
+suso:s000440,mäntähuilu,#N/A,fmpo:00691,seko:00691
+suso:s000441,nynnypilli,#N/A,fmpo:00707,seko:00707
+suso:s000442,näppäinharmonikka,#N/A,fmpo:00710,seko:00710
+suso:s000443,oboe d'amore,#N/A,fmpo:00713,seko:00713
+suso:s000444,oboesoitin,#N/A,fmpo:00715,seko:00715
+suso:s000445,ondes Martenot,#N/A,fmpo:00725,seko:00725
+suso:s000446,orfarion,#N/A,fmpo:00726,seko:00726
+suso:s000447,pienoiskantele,#N/A,fmpo:00768,seko:00768
+suso:s000448,pikkolotrumpetti,#N/A,fmpo:00773,seko:00773
+suso:s000449,pommeri,#N/A,fmpo:00791,seko:00791
+suso:s000450,portugalilainen kitara,#N/A,fmpo:00793,seko:00793
+suso:s000451,preparoitu piano,#N/A,fmpo:00798,seko:00798
+suso:s000452,psaltteri,#N/A,fmpo:00799,seko:00799
+suso:s000453,putkikellot,#N/A,fmpo:00811,seko:00811
+suso:s000454,pykäläpilli,#N/A,fmpo:00820,seko:00820
+suso:s000455,pyykkilauta,#N/A,fmpo:00824,seko:00824
+suso:s000456,quena,#N/A,fmpo:00829,seko:00829
+suso:s000457,ranketti,#N/A,fmpo:00841,seko:00841
+suso:s000458,renessanssikitara,#N/A,fmpo:00848,seko:00848
+suso:s000459,reunahuilu,#N/A,fmpo:00851,seko:00851
+suso:s000460,räty,#N/A,fmpo:00872,seko:00872
+suso:s000461,saarijärvenkantele,#N/A,fmpo:00873,seko:00873
+suso:s000462,saha (soitin),#N/A,fmpo:00877,seko:00877
+suso:s000463,saksofoni,#N/A,fmpo:00879,seko:00879
+suso:s000464,santūr,#N/A,fmpo:00886,seko:00886
+suso:s000465,sarod,#N/A,fmpo:00895,seko:00895
+suso:s000466,saùng-gauk,#N/A,fmpo:00902,seko:00902
+suso:s000467,serpentti,#N/A,fmpo:00915,seko:00915
+suso:s000468,setār,#N/A,fmpo:00916,seko:00916
+suso:s000469,shamisen,#N/A,fmpo:00921,seko:00921
+suso:s000470,shō,#N/A,fmpo:00924,seko:00924
+suso:s000471,sisteri,#N/A,fmpo:00940,seko:00940
+suso:s000472,äänimalja,#N/A,fmpo:00957,seko:00957
+suso:s000473,sopraanosaksofoni,#N/A,fmpo:00967,seko:00967
+suso:s000474,sopraniinosaksofoni,#N/A,fmpo:00971,seko:00971
+suso:s000475,sousafoni,#N/A,fmpo:00976,seko:00976
+suso:s000476,spilåpipa,#N/A,fmpo:00977,seko:00977
+suso:s000477,spinetti,#N/A,fmpo:00978,seko:00978
+suso:s000478,surmandal,#N/A,fmpo:01000,seko:01000
+suso:s000479,suu-urut,#N/A,fmpo:01004,seko:01004
+suso:s000480,sylinterirumpu,#N/A,fmpo:01015,seko:01015
+suso:s000481,sähkökantele,#N/A,fmpo:01018,seko:01018
+suso:s000482,sähköviulu,#N/A,fmpo:01023,seko:01023
+suso:s000483,tabl,#N/A,fmpo:01031,seko:01031
+suso:s000484,daegeum,#N/A,fmpo:01034,seko:01034
+suso:s000485,tamtam,#N/A,fmpo:01054,seko:01054
+suso:s000486,tār,#N/A,fmpo:01063,seko:01063
+suso:s000487,tenorigamba,#N/A,fmpo:01078,seko:01078
+suso:s000488,tenoripasuuna,#N/A,fmpo:01081,seko:01081
+suso:s000489,tenorisaksofoni,#N/A,fmpo:01082,seko:01082
+suso:s000490,tenoritorvi,#N/A,fmpo:01084,seko:01084
+suso:s000491,teorbi,#N/A,fmpo:01086,seko:01086
+suso:s000492,tinapilli,#N/A,fmpo:01095,seko:01095
+suso:s000493,tizi,#N/A,fmpo:01099,seko:01099
+suso:s000494,tom-tom,#N/A,fmpo:01105,seko:01105
+suso:s000495,torupill,#N/A,fmpo:01108,seko:01108
+suso:s000496,trautonium,#N/A,fmpo:01109,seko:01109
+suso:s000497,puukenkäviulu,#N/A,fmpo:01120,seko:01120
+suso:s000498,tuila,#N/A,fmpo:01133,seko:01133
+suso:s000499,tulppakanavahuilu,#N/A,fmpo:01134,seko:01134
+suso:s000500,tuulikapselisoitin,#N/A,fmpo:01149,seko:01149
+suso:s000501,ūd,#N/A,fmpo:01155,seko:01155
+suso:s000502,urkukampiliira,#N/A,fmpo:01163,seko:01163
+suso:s000503,urkuklaveri,#N/A,fmpo:01164,seko:01164
+suso:s000504,valiha,#N/A,fmpo:01168,seko:01168
+suso:s000505,vapaalehdykkäsoitin,#N/A,fmpo:01170,seko:01170
+suso:s000506,venäjäntorvi,#N/A,fmpo:01173,seko:01173
+suso:s000507,vibrafoni,#N/A,fmpo:01176,seko:01176
+suso:s000508,vihuela,#N/A,fmpo:01180,seko:01180
+suso:s000509,vina,#N/A,fmpo:01182,seko:01182
+suso:s000510,viola da spalla,#N/A,fmpo:01186,seko:01186
+suso:s000511,žaleika,#N/A,fmpo:01214,seko:01214
+suso:s000512,sormisymbaalit,#N/A,fmpo:01219,seko:01219
+suso:s000513,zūrnā,#N/A,fmpo:01221,seko:01221
+suso:s000514,pitkähuilu,#N/A,fmpo:00782,seko:00782
+suso:s000515,chitarrone,#N/A,fmpo:x476,#N/A
+suso:s000516,3-rivinen harmonikka,#N/A,fmpo:00003,seko:00003
+suso:s000517,agogô,#N/A,fmpo:00021,seko:00021
+suso:s000518,omniwerk,#N/A,fmpo:01227,seko:01227
+suso:s000519,puinen sarviklarinetti,#N/A,fmpo:x499,#N/A
+suso:s000520,puusarvi,#N/A,fmpo:x503,#N/A
+suso:s000521,āžrags,#N/A,fmpo:00068,seko:00068
+suso:s000522,baraban,#N/A,fmpo:00100,seko:00100
+suso:s000523,basedla,#N/A,fmpo:00108,seko:00108
+suso:s000524,berjosta,#N/A,fmpo:00134,seko:00134
+suso:s000525,borija,#N/A,fmpo:00149,seko:00149
+suso:s000526,bubon,#N/A,fmpo:00158,seko:00158
+suso:s000527,būgnas,#N/A,fmpo:00165,seko:00165
+suso:s000528,būgnelis,#N/A,fmpo:00166,seko:00166
+suso:s000529,bungas,#N/A,fmpo:00172,seko:00172
+suso:s000530,dāira,#N/A,fmpo:00259,seko:00259
+suso:s000531,daudytė,#N/A,fmpo:00264,seko:00264
+suso:s000532,dūda,#N/A,fmpo:00295,seko:00295
+suso:s000533,dūdas,#N/A,fmpo:00296,seko:00296
+suso:s000534,dudka,#N/A,fmpo:00297,seko:00297
+suso:s000535,dzindzinis,#N/A,fmpo:00314,seko:00314
+suso:s000536,garmon,#N/A,fmpo:00364,seko:00364
+suso:s000537,garmonik,#N/A,fmpo:00365,seko:00365
+suso:s000538,ģīga,#N/A,fmpo:00372,seko:00372
+suso:s000539,gudok,#N/A,fmpo:00384,seko:00384
+suso:s000540,husla,#N/A,fmpo:00421,seko:00421
+suso:s000541,kaza (tulppakanavahuilu),#N/A,fmpo:00481,seko:00481
+suso:s000542,klabatas,#N/A,fmpo:00511,seko:00511
+suso:s000543,kuvikli,#N/A,fmpo:00563,seko:00563
+suso:s000544,kvieslė,#N/A,fmpo:00564,seko:00564
+suso:s000545,lamzdelis,#N/A,fmpo:00576,seko:00576
+suso:s000546,livenka,#N/A,fmpo:00609,seko:00609
+suso:s000547,molinukas,#N/A,fmpo:00677,seko:00677
+suso:s000548,núdi,#N/A,fmpo:00706,seko:00706
+suso:s000549,ožragis,#N/A,fmpo:00733,seko:00733
+suso:s000550,pūslé,#N/A,fmpo:00810,seko:00810
+suso:s000551,ragas,#N/A,fmpo:00835,seko:00835
+suso:s000552,rags,#N/A,fmpo:00836,seko:00836
+suso:s000553,saratovskaja garmon,#N/A,fmpo:00891,seko:00891
+suso:s000554,skudučiai,#N/A,fmpo:00946,seko:00946
+suso:s000555,sopìlka,#N/A,fmpo:00962,seko:00962
+suso:s000556,stabule,#N/A,fmpo:00981,seko:00981
+suso:s000557,stalo boselis,#N/A,fmpo:00982,seko:00982
+suso:s000558,švilpa,#N/A,fmpo:01007,seko:01007
+suso:s000559,svilpe,#N/A,fmpo:01008,seko:01008
+suso:s000560,svirjel,#N/A,fmpo:01010,seko:01010
+suso:s000561,svistulka,#N/A,fmpo:01012,seko:01012
+suso:s000562,tabalas,#N/A,fmpo:01029,seko:01029
+suso:s000563,taure,#N/A,fmpo:01069,seko:01069
+suso:s000564,tümïr,#N/A,fmpo:01153,seko:01153
+suso:s000565,dilrubā,#N/A,fmpo:00276,seko:00276
+suso:s000566,4-rivinen harmonikka,#N/A,fmpo:00004,seko:00004
+suso:s000567,5-rivinen harmonikka,#N/A,fmpo:00006,seko:00006
+suso:s000568,6-rivinen harmonikka,#N/A,fmpo:00007,seko:00007
+suso:s000569,7-kielinen kitara,#N/A,fmpo:00008,seko:00008
+suso:s000570,13-kielinen kantele,#N/A,fmpo:00013,seko:00013
+suso:s000571,acordeon,#N/A,fmpo:00015,seko:00015
+suso:s000572,agogô triplo,#N/A,fmpo:00022,seko:00022
+suso:s000573,aidatrumpetti,#N/A,fmpo:00024,seko:00024
+suso:s000574,alttochalumeau,#N/A,fmpo:00034,seko:00034
+suso:s000575,alttogamba,#N/A,fmpo:00035,seko:00035
+suso:s000576,alttoklarinetti,#N/A,fmpo:00037,seko:00037
+suso:s000577,alttopasuuna,#N/A,fmpo:00039,seko:00039
+suso:s000578,alttosinkki,#N/A,fmpo:00041,seko:00041
+suso:s000579,alttotorvi,#N/A,fmpo:00042,seko:00042
+suso:s000580,Appalachian dulcimer,#N/A,fmpo:00052,seko:00052
+suso:s000581,balaban (klarinettisoitin),#N/A,fmpo:00075,seko:00075
+suso:s000582,bālabān (oboesoitin),#N/A,fmpo:00076,seko:00076
+suso:s000583,bandolin (Ecuador),#N/A,fmpo:00088,seko:00088
+suso:s000584,bandurria,#N/A,fmpo:00092,seko:00092
+suso:s000585,banjoriina,#N/A,fmpo:00098,seko:00098
+suso:s000586,basettiharmonikka,#N/A,fmpo:00109,seko:00109
+suso:s000587,basettiklarinetti,#N/A,fmpo:00110,seko:00110
+suso:s000588,bassanello,#N/A,fmpo:00112,seko:00112
+suso:s000589,bassobanjo,#N/A,fmpo:00115,seko:00115
+suso:s000590,bassochalumeau,#N/A,fmpo:00116,seko:00116
+suso:s000591,bassopommeri,#N/A,fmpo:00123,seko:00123
+suso:s000592,bassosinkki,#N/A,fmpo:00126,seko:00126
+suso:s000593,bassotorvi,#N/A,fmpo:00127,seko:00127
+suso:s000594,bouteillophone,#N/A,fmpo:00151,seko:00151
+suso:s000595,tambura,#N/A,fmpo:00170,seko:00170
+suso:s000596,bumbassi,#N/A,fmpo:00171,seko:00171
+suso:s000597,buzuq,#N/A,fmpo:00175,seko:00175
+suso:s000598,C-melodiasaksofoni,#N/A,fmpo:00176,seko:00176
+suso:s000599,cascabel,#N/A,fmpo:00187,seko:00187
+suso:s000600,claviola (lyömäsoitin),#N/A,fmpo:00232,seko:00232
+suso:s000601,claviola (vapaalehdykkäsoitin),#N/A,fmpo:00233,seko:00233
+suso:s000602,clavioline,#N/A,fmpo:00234,seko:00234
+suso:s000603,country-kitara,#N/A,fmpo:00244,seko:00244
+suso:s000604,daula,#N/A,fmpo:00266,seko:00266
+suso:s000605,diple (säkkipilli),#N/A,fmpo:00277,seko:00277
+suso:s000606,diskanttigamba,#N/A,fmpo:00278,seko:00278
+suso:s000607,division viol,#N/A,fmpo:00280,seko:00280
+suso:s000608,duduk (tulppakanavahuilu),#N/A,fmpo:00298,seko:00298
+suso:s000609,tambura (sähkösoitin) ,#N/A,fmpo:00320,seko:00320
+suso:s000610,englanninkitara,#N/A,fmpo:00321,seko:00321
+suso:s000611,gemshorn,#N/A,fmpo:00366,seko:00366
+suso:s000612,hekkelfoni,#N/A,fmpo:00402,seko:00402
+suso:s000613,hiekkapaperi,#N/A,fmpo:00406,seko:00406
+suso:s000614,hi-hat,#N/A,fmpo:00408,seko:00408
+suso:s000615,hummel,#N/A,fmpo:00419,seko:00419
+suso:s000616,vesiurut,#N/A,fmpo:00424,seko:00424
+suso:s000617,jalkiocembalo,#N/A,fmpo:00433,seko:00433
+suso:s000618,jalkioharmonikka,#N/A,fmpo:00434,seko:00434
+suso:s000619,jalkioklavikordi,#N/A,fmpo:00435,seko:00435
+suso:s000620,jalkiopiano,#N/A,fmpo:00436,seko:00436
+suso:s000621,jalkiosähköurut,#N/A,fmpo:00437,seko:00437
+suso:s000622,jousiklaveri,#N/A,fmpo:00444,seko:00444
+suso:s000623,kampa (soitin),#N/A,fmpo:00461,seko:00461
+suso:s000624,kelloharppu,#N/A,fmpo:00486,seko:00486
+suso:s000625,kellopeliklaveri,#N/A,fmpo:00488,seko:00488
+suso:s000626,kellositra,#N/A,fmpo:00489,seko:00489
+suso:s000627,kitarabanjo,#N/A,fmpo:00505,seko:00505
+suso:s000628,kitarasyntetisaattori,#N/A,fmpo:00506,seko:00506
+suso:s000629,klavinetti,#N/A,fmpo:00516,seko:00516
+suso:s000630,kontrabassohuilu,#N/A,fmpo:00528,seko:00528
+suso:s000631,kontrabassopasuuna,#N/A,fmpo:00531,seko:00531
+suso:s000632,kontrabassopommeri,#N/A,fmpo:00532,seko:00532
+suso:s000633,kontrabassosaksofoni,#N/A,fmpo:00533,seko:00533
+suso:s000634,kontrabassoserpentti,#N/A,fmpo:00534,seko:00534
+suso:s000635,kromaattinen harppu,#N/A,fmpo:00549,seko:00549
+suso:s000636,käyrä sinkki,#N/A,fmpo:00571,seko:00571
+suso:s000637,lemmenchalumeau,#N/A,fmpo:00591,seko:00591
+suso:s000638,lira da braccio,#N/A,fmpo:00600,seko:00600
+suso:s000639,luut,#N/A,fmpo:00621,seko:00621
+suso:s000640,mandocello,#N/A,fmpo:00635,seko:00635
+suso:s000641,mandoliinibanjo,#N/A,fmpo:00638,seko:00638
+suso:s000642,marovany (laatikkositra),#N/A,fmpo:00649,seko:00649
+suso:s000643,melodiabassoharmonikka,#N/A,fmpo:00661,seko:00661
+suso:s000644,neulaviulu,#N/A,fmpo:00699,seko:00699
+suso:s000645,Northumbrian pipes,#N/A,fmpo:00705,seko:00705
+suso:s000646,näppäilyrumpu,#N/A,fmpo:00708,seko:00708
+suso:s000647,olifantti,#N/A,fmpo:00722,seko:00722
+suso:s000648,olkipilli,#N/A,fmpo:00723,seko:00723
+suso:s000649,pelti,#N/A,fmpo:00759,seko:00759
+suso:s000650,pikkoloviulu,#N/A,fmpo:00774,seko:00774
+suso:s000651,player piano,#N/A,fmpo:00784,seko:00784
+suso:s000652,regaaliurut,#N/A,fmpo:00847,seko:00847
+suso:s000653,rgyud-mang,#N/A,fmpo:00854,seko:00854
+suso:s000654,rommelpot,#N/A,fmpo:00858,seko:00858
+suso:s000655,ruukku (lyömäsoitin),#N/A,fmpo:00867,seko:00867
+suso:s000656,sadekeppi,#N/A,fmpo:00875,seko:00875
+suso:s000657,baritoniukulele,#N/A,fmpo:131606,seko:131606
+suso:s000658,bassoukulele,#N/A,fmpo:131607,seko:131607
+suso:s000659,harmonichord,#N/A,fmpo:151499,seko:151499
+suso:s000660,luthéal,#N/A,fmpo:86454,seko:86454
+suso:s000661,saxonette,#N/A,fmpo:86527,seko:86527
+suso:s000662,polkuharmoni,#N/A,fmpo:x481,#N/A
+suso:s000663,urkuharmoni,#N/A,fmpo:x482,#N/A
+suso:s000664,sähkökontrabasso,#N/A,fmpo:x496,#N/A
+suso:s000665,saxhorn,#N/A,fmpo:00904,seko:00904
+suso:s000666,suujousi,#N/A,fmpo:01002,seko:01002
+suso:s000667,litofoni,#N/A,fmpo:00605,seko:00605
+suso:s000668,tumba,#N/A,fmpo:01136,seko:01136
+suso:s000669,sopraanochalumeau,#N/A,fmpo:00964,seko:00964
+suso:s000670,saxello,#N/A,fmpo:00903,seko:00903
