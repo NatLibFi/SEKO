@@ -2,7 +2,7 @@
 
 During the editorial phase, several concepts have been set as deprecated. Most of them are redirected, usually to the concept with which it is merged, but sometimes to a broader concept. In some cases the concept ID is just inactivated.
 
-### List (status on 2026-07-04):
+### List (status on 2026-12-28):
 
 | Deprecated ID | label | replacedBy ID | label | Github issue number |
 | - | - | - | - | - |
@@ -33,4 +33,5 @@ During the editorial phase, several concepts have been set as deprecated. Most o
 | seko:01137 | tumbandera | seko:01233 | maajousi **(NEW)** | [#57](https://github.com/NatLibFi/SEKO/issues/57) |
 | seko:01231 | laatikkorumpu | seko:00181 | cajón | [#73](https://github.com/NatLibFi/SEKO/issues/73) |
 | seko:00808 | pullotorvi | seko:01145 | turu | [#156](https://github.com/NatLibFi/SEKO/issues/156) | 
+| seko:00365 | garmonik | seko:00364 | garmon | [#4](https://github.com/NatLibFi/SEKO/issues/4) | 
 | tbc | - | - | - | - | 
