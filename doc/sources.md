@@ -57,7 +57,7 @@ natur att kunna lexikaliskt behandlas.
     - https://dn790003.ca.archive.org/0/items/dli.ministry.25964/ignca-920-rb_text.pdf
     - Index on pages 91-97.
 - Beck, John H. (Ed) **Encyclopedia of Percussion.** 436 pages. Garland Refrence Library of the Hunanities (Vol 947), 1995.  ISBN 0-8153-2894-X.
-   - https://www.finna.fi/Record/helmet.1022751/
+   - http://www.wikidata.org/entity/Q143290327
 
 ---
 ## Sources referred to in the original dataset (1998-2002)
